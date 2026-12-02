@@ -1,0 +1,61 @@
+# QuickDrive Launcher
+
+[Français](index.md) · [English](../en-US/index.md) · [Español](../es-ES/index.md) · [Italiano](../it-IT/index.md) · [Português](../pt-PT/index.md) · [Deutsch](../de-DE/index.md)
+
+<img src="../assets/app-icon-512.png" alt="QuickDrive Launcher" width="104">
+
+**Toutes vos adresses du quotidien au même endroit, sur Android et Android Auto.**
+
+QuickDrive Launcher rassemble vos raccourcis de déplacement au même endroit. Enregistrez l’école, le bureau, l’adresse d’un client ou votre parking habituel. Au moment de partir, touchez la destination pour l’ouvrir dans votre GPS depuis le téléphone ou Android Auto.
+
+[**Vérifier sur Google Play**](https://play.google.com/store/apps/details?id=fr.quickdrivelauncher.app)
+
+Gratuite. Disponibilité publique à confirmer.
+
+<a href="./phone-01-drive.png"><img src="./phone-01-drive.png" alt="Sur votre téléphone" width="120"></a> <a href="../en-US/android-auto-01-drive.jpg"><img src="../en-US/android-auto-01-drive.jpg" alt="Avec Android Auto" width="420"></a>
+
+## Ce que vous y gagnez
+
+- Séparez vos destinations personnelles, professionnelles et de voyage avec des profils.
+- Personnalisez les noms et icônes, réorganisez vos destinations et choisissez de grandes tuiles, des tuiles moyennes ou une liste.
+- Partagez une destination avec une autre application ou copiez-la dans un autre profil.
+- Exportez et restaurez vos données avec des sauvegardes .qdl, avec protection facultative par mot de passe.
+
+## Sur votre téléphone
+
+<a href="./phone-01-drive.png"><img src="./phone-01-drive.png" alt="En route" width="250"></a> <a href="./phone-02-manage.png"><img src="./phone-02-manage.png" alt="Gérer" width="250"></a>
+
+- **En route** — Repérez une destination grâce à son icône et ouvrez son adresse dans votre GPS.
+- **Gérer** — Vérifiez, modifiez, copiez ou partagez les destinations du profil.
+
+## Avec Android Auto
+
+Retrouvez vos profils et sélectionnez une destination sur l’écran de la voiture pour transmettre son adresse au GPS compatible. Préparez les adresses et modifiez les profils à l’arrêt.
+
+<a href="../en-US/android-auto-01-drive.jpg"><img src="../en-US/android-auto-01-drive.jpg" alt="Avec Android Auto" width="730"></a>
+
+*Capture réelle d’une version antérieure, en anglais. Capture à fournir pour l’interface actuelle.*
+
+## Du téléphone à la voiture
+
+Enregistrez vos adresses sur le téléphone. Connectez-le à Android Auto pour retrouver les mêmes profils et destinations.
+
+## Infos pratiques
+
+Android 8 ou ultérieur sur téléphone. Android Auto requiert un téléphone et un véhicule ou autoradio compatibles ainsi qu’une application GPS compatible.
+
+Utilisation gratuite, sans compte dans l’application. Disponible en français, anglais, espagnol, italien, portugais et allemand.
+
+Les profils et adresses sont enregistrés sur le téléphone. Firebase Analytics mesure l’utilisation de l’app. L’événement de navigation ne contient ni le nom ni l’adresse de la destination. [Politique de confidentialité](https://denvrstudio.github.io/QuickDriveLauncher/)
+
+## Questions fréquentes
+
+**Puis-je l’utiliser sans Android Auto ?**  
+Oui, les raccourcis fonctionnent aussi sur le téléphone avec un GPS compatible.
+
+**Comment retrouver mes adresses sur un nouveau téléphone ?**  
+Exportez puis importez votre sauvegarde .qdl. L’import remplace les données présentes.
+
+---
+
+Repérez l’icône bleue aux trois tuiles blanches. [**Vérifier sur Google Play**](https://play.google.com/store/apps/details?id=fr.quickdrivelauncher.app)

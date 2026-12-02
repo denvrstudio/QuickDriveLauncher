@@ -1,0 +1,261 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Alle Alltagsadressen an einem Ort auf Android und in Android Auto.">
+  <title>QuickDrive Launcher – Alle Alltagsadressen an einem Ort auf Android und in Android Auto.</title>
+  <link rel="icon" type="image/png" href="../assets/app-icon-512.png">
+  <style>
+    :root {
+      color-scheme: light;
+      --ink: #14213b;
+      --muted: #435471;
+      --brand: #1d46a8;
+      --line: #d7e1ef;
+      --wash: #eff4fc;
+      --night: #101b31;
+      --pale: #d0def5;
+      --mint: #bcf7da;
+      --max: 76rem;
+      font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+      color: var(--ink);
+      background: #f9fbfe;
+      line-height: 1.6;
+    }
+    *, *::before, *::after { box-sizing: border-box; }
+    html { scroll-padding-top: 1rem; }
+    body { margin: 0; }
+    img { display: block; max-width: 100%; }
+    button, summary { cursor: pointer; }
+    button { font: inherit; }
+    a { color: var(--brand); text-underline-offset: .21em; }
+    :focus-visible { outline: 3px solid #2e70e7; outline-offset: 4px; }
+    .dark :focus-visible { outline-color: #9cebc1; }
+    h1, h2, h3, p, figure, dl, dd { margin: 0; }
+    h1, h2, h3 { line-height: 1.1; letter-spacing: -.035em; }
+    h1 { font-size: clamp(2.7rem, 5.2vw, 5.1rem); max-width: 13ch; }
+    h2 { font-size: clamp(2rem, 3.8vw, 3.45rem); }
+    h3 { font-size: 1.25rem; }
+    p + p { margin-top: .9rem; }
+    .wrap { width: min(var(--max), calc(100% - 3rem)); margin-inline: auto; }
+    .skip { position: absolute; z-index: 3; left: 1rem; top: .8rem; transform: translateY(-180%); background: white; padding: .6rem 1rem; border-radius: .5rem; }
+    .skip:focus { transform: none; }
+    .dark { background: var(--night); color: #f5f8ff; }
+    .dark p, .dark figcaption { color: var(--pale); }
+    .dark a:not(.button) { color: inherit; }
+    .bar { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: .55rem 1.5rem; padding-block: 1.05rem; border-bottom: 1px solid #344562; }
+    .brand { display: inline-flex; gap: .7rem; align-items: center; font-weight: 750; text-decoration: none; }
+    .brand-icon { width: 2.45rem; height: auto; border-radius: .56rem; flex: none; }
+    .bar nav { display: flex; flex-wrap: wrap; gap: .2rem 1rem; font-size: .92rem; }
+    .bar nav a { display: flex; align-items: center; min-height: 2.75rem; text-decoration: none; }
+    .bar nav a:hover { text-decoration: underline; }
+    .hero { display: grid; grid-template-columns: minmax(0, .88fr) minmax(0, 1.12fr); align-items: center; gap: clamp(1.7rem, 4vw, 4.5rem); padding-block: clamp(2.7rem, 7vw, 6.5rem); }
+    .product-mark { display: flex; align-items: center; gap: .8rem; margin-bottom: 1.35rem; color: #f5f8ff; font-weight: 700; }
+    .product-mark .brand-icon { width: 4rem; border-radius: .95rem; }
+    .hero p { margin-top: 1.25rem; max-width: 39ch; font-size: clamp(1rem, 1.6vw, 1.2rem); }
+    .actions { display: flex; flex-wrap: wrap; align-items: center; gap: .75rem 1.1rem; margin-top: 1.65rem; }
+    .button { display: inline-flex; align-items: center; justify-content: center; gap: .55rem; min-height: 3rem; padding: .65rem 1rem; border-radius: .65rem; text-decoration: none; font-weight: 750; }
+    .button svg { width: 1.2rem; height: 1.2rem; flex: none; }
+    .primary { color: #0c2a22; background: var(--mint); }
+    .primary:hover { background: #9deec4; }
+    .hero .availability, .availability { font-size: .875rem; margin-top: .75rem; }
+    .showcase { min-width: 0; display: grid; grid-template-columns: minmax(0, .37fr) minmax(0, 1fr); align-items: center; gap: clamp(.55rem, 2.3vw, 1.75rem); }
+    .showcase figure { min-width: 0; }
+    .showcase figcaption { font-size: .875rem; text-align: center; margin-top: .7rem; }
+    .shot { display: block; position: relative; width: 100%; padding: 0; color: white; background: #131b2b; border: 0; box-shadow: 0 .7rem 1.5rem #09142635; }
+    .shot img { width: 100%; height: auto; border-radius: .65rem; }
+    .shot.phone { border: .32rem solid #344258; border-radius: 1rem; }
+    .shot.car { border: .42rem solid #344258; border-radius: 1rem; }
+    .shot:hover { border-color: #7084a4; }
+    .zoom { display: grid; place-items: center; width: 1.8rem; height: 1.8rem; margin: .25rem .25rem 0 auto; border-radius: 50%; color: #162645; background: #f2f6ff; pointer-events: none; }
+    .zoom svg { width: 1.1rem; height: 1.1rem; }
+    .section { padding-block: clamp(3rem, 6.5vw, 6rem); }
+    .intro { max-width: 48rem; margin-bottom: clamp(1.55rem, 4vw, 2.75rem); }
+    .intro p { color: var(--muted); font-size: 1.08rem; margin-top: .85rem; max-width: 57ch; }
+    .points { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 1.5rem; }
+    .points li { border-top: 2px solid #b2c7ee; padding-top: 1.25rem; }
+    .points svg { width: 2.25rem; height: 2.25rem; display: block; padding: .39rem; color: var(--brand); background: #e6eefb; border-radius: .6rem; margin-bottom: .85rem; }
+    .points p { color: var(--muted); margin-top: .5rem; }
+    .wash { background: var(--wash); }
+    .phone-section { display: grid; grid-template-columns: minmax(0, .7fr) minmax(0, 1fr); align-items: start; gap: clamp(1.5rem, 5vw, 4.5rem); }
+    .phone-section .intro { margin-bottom: 0; }
+    .gallery { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: clamp(1rem, 3vw, 2.5rem); }
+    .gallery figure { min-width: 0; }
+    .gallery .shot { max-width: 17rem; margin-inline: auto; }
+    figcaption { margin-top: 1rem; color: var(--muted); }
+    figcaption strong { display: block; color: var(--ink); margin-bottom: .16rem; }
+    .car-section { display: grid; grid-template-columns: minmax(0, .63fr) minmax(0, 1fr); align-items: center; gap: clamp(1.5rem, 5vw, 4rem); }
+    .car-section .intro { margin-bottom: 0; }
+    .car-section .intro p { color: var(--pale); }
+    .car-section .shot { max-width: 50.125rem; }
+    .car-section figcaption { font-size: .9rem; }
+    .car-note { display: block; margin-top: .35rem; }
+    .steps { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); list-style: none; margin: 0; padding: 0; gap: 1.35rem; }
+    .steps li { border-left: 3px solid #a9bfeb; padding: .15rem 0 .15rem 1rem; }
+    .steps p { margin-top: .5rem; color: var(--muted); }
+    .practical { display: grid; grid-template-columns: minmax(0, .9fr) minmax(0, 1.1fr); gap: clamp(2.2rem, 6vw, 5rem); }
+    .practical h2 { font-size: clamp(1.85rem, 3.3vw, 2.6rem); margin-bottom: 1.3rem; }
+    .facts > div, details { padding-block: .85rem; border-top: 1px solid #bbcbe2; }
+    dt, summary { font-weight: 750; }
+    dd, details p { color: var(--muted); margin-top: .35rem; }
+    summary { min-height: 2rem; }
+    details[open] summary { margin-bottom: .35rem; }
+    .last { display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 1.4rem; }
+    .last h2 { font-size: clamp(2rem, 4vw, 3rem); max-width: 23ch; }
+    .last p { margin-top: .7rem; }
+    .last .availability { max-width: 29ch; }
+    footer { border-top: 1px solid #344562; padding-block: 1.15rem; }
+    .foot { display: flex; align-items: center; flex-wrap: wrap; gap: .65rem 1.4rem; color: var(--pale); font-size: .9rem; }
+    dialog { width: min(94vw, 60rem); max-width: none; max-height: 95dvh; padding: .9rem; border: 1px solid #536682; border-radius: 1rem; background: var(--night); color: #f5f8ff; }
+    dialog::backdrop { background: #071024cf; }
+    dialog .viewer-bar { display: flex; align-items: center; justify-content: space-between; gap: .7rem; margin-bottom: .75rem; }
+    dialog .viewer-bar p { font-weight: 700; }
+    dialog button { min-height: 2.75rem; padding: .4rem .8rem; border: 1px solid #91a5ca; border-radius: .45rem; color: #f5f8ff; background: #23395f; }
+    dialog img { width: auto; height: auto; max-width: 100%; max-height: calc(95dvh - 5.1rem); margin-inline: auto; object-fit: contain; }
+    body:has(dialog[open]) { overflow: hidden; }
+    @media (max-width: 56rem) {
+      .hero, .phone-section, .car-section, .practical { grid-template-columns: minmax(0, 1fr); }
+      .hero h1 { max-width: 17ch; }
+      .hero p { max-width: 51ch; }
+      .showcase { max-width: 42rem; width: 100%; margin-inline: auto; }
+      .gallery { max-width: 41rem; }
+      .car-section figure { width: min(100%, 46rem); }
+      .points { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    }
+    @media (max-width: 36rem) {
+      .wrap { width: calc(100% - 2rem); }
+      .bar { padding-block: .8rem; }
+      .bar nav { width: 100%; }
+      .hero { gap: 1.8rem; }
+      .product-mark .brand-icon { width: 3.2rem; }
+      .showcase .shot { border-width: .24rem; border-radius: .65rem; }
+      .showcase .shot img { border-radius: .38rem; }
+      .gallery, .steps { grid-template-columns: minmax(0, 1fr); }
+      .gallery { gap: 1.75rem; }
+      .gallery figcaption { max-width: 28rem; margin-inline: auto; }
+      .points { gap: 1.25rem; }
+      .points h3 { font-size: 1.1rem; }
+    }
+  </style>
+</head>
+<body>
+  <a class="skip" href="#content">Zum Inhalt</a>
+  <header class="dark" id="top">
+    <div class="wrap bar">
+      <a class="brand" href="#top"><img class="brand-icon" src="../assets/app-icon-512.png" alt="" width="512" height="512">QuickDrive Launcher</a>
+      <nav aria-label="Seitenbereiche">
+        <a href="#phone">Android-Smartphone</a>
+        <a href="#car">Android Auto</a>
+        <a href="#info">Praktische Informationen</a>
+      </nav>
+      <nav aria-label="Sprachen">
+        <a href="../index.html" lang="fr" hreflang="fr-FR">Français</a>
+        <a href="../en-US/index.html" lang="en" hreflang="en-US">English</a>
+        <a href="../it-IT/index.html" lang="it" hreflang="it-IT">Italiano</a>
+        <a href="../es-ES/index.html" lang="es" hreflang="es-ES">Español</a>
+        <a href="../de-DE/index.html" lang="de" hreflang="de-DE" aria-current="page">Deutsch</a>
+      </nav>
+    </div>
+    <div class="wrap hero">
+      <div>
+        <div class="product-mark"><img class="brand-icon" src="../assets/app-icon-512.png" alt="" width="512" height="512">QuickDrive Launcher</div>
+        <h1>Alle Alltagsadressen an einem Ort auf Android und in Android Auto.</h1>
+        <p>QuickDrive Launcher sammelt die Adressen deiner täglichen Wege an einem Ort. Speichere die Schule, das Büro, die Adresse eines Kunden oder deinen üblichen Parkplatz. Wenn du aufbrichst, genügt ein Tippen auf das gespeicherte Ziel, um die Adresse in deiner Navi-App auf dem Smartphone oder in Android Auto zu öffnen.</p>
+        <div class="actions"><a class="button primary" href="https://play.google.com/store/apps/details?id=fr.quickdrivelauncher.app&amp;hl=de">Verfügbarkeit bei Google Play prüfen</a><a href="#phone">Screenshots ansehen</a></div>
+        <p class="availability">Kostenlos. Öffentliche Verfügbarkeit noch zu bestätigen.</p>
+      </div>
+      <div class="showcase">
+        <figure><button class="shot phone" type="button" aria-label="Vergrößern. Losfahren" data-zoom><img src="../en-US/phone-01-drive.png" alt="Losfahren" width="1080" height="2340" loading="eager"></button><figcaption>Android-Smartphone</figcaption></figure>
+        <figure><button class="shot car" type="button" aria-label="Vergrößern. Mit Android Auto" data-zoom><img src="../en-US/android-auto-01-drive.jpg" alt="Mit Android Auto" width="802" height="512" loading="eager"></button><figcaption>Android Auto · Archivaufnahme</figcaption></figure>
+      </div>
+    </div>
+  </header>
+  <main id="content">
+    <section class="section wrap">
+      <div class="intro"><h2>Deine Vorteile</h2></div>
+      <ul class="points">
+        <li><p>Organisiere private, berufliche und Reiseziele in eigenen Profilen.</p></li>
+        <li><p>Vergib Namen und Symbole, sortiere deine Ziele und wähle zwischen großen Kacheln, mittleren Kacheln und einer Liste.</p></li>
+        <li><p>Teile ein Ziel mit einer anderen App oder kopiere es in ein anderes Profil.</p></li>
+        <li><p>Exportiere und importiere deine Daten als .qdl-Sicherung mit optionalem Passwortschutz.</p></li>
+      </ul>
+    </section>
+    <section class="section wash" id="phone">
+      <div class="wrap phone-section">
+        <div class="intro"><h2>Auf deinem Smartphone</h2><p>Smartphone-Screenshots auf Englisch. Deutsche Screenshots fehlen noch.</p></div>
+        <div class="gallery">
+          <figure><button class="shot phone" type="button" aria-label="Vergrößern. Losfahren" data-zoom><img src="../en-US/phone-01-drive.png" alt="Losfahren" width="1080" height="2340" loading="lazy"></button><figcaption><strong>Losfahren</strong>Erkenne dein Ziel am Symbol und öffne seine Adresse in deiner Navi-App.</figcaption></figure>
+          <figure><button class="shot phone" type="button" aria-label="Vergrößern. Verwalten" data-zoom><img src="../en-US/phone-02-manage.png" alt="Verwalten" width="1080" height="2340" loading="lazy"></button><figcaption><strong>Verwalten</strong>Prüfe, bearbeite, kopiere oder teile die Ziele des Profils.</figcaption></figure>
+        </div>
+      </div>
+    </section>
+    <section class="section dark" id="car">
+      <div class="wrap car-section">
+        <div class="intro"><h2>Mit Android Auto</h2><p>Öffne deine Profile auf dem Fahrzeugdisplay und wähle ein Ziel, um seine Adresse an eine kompatible Navi-App zu senden. Bereite Adressen vor und bearbeite Profile bei geparktem Fahrzeug.</p></div>
+        <figure><button class="shot car" type="button" aria-label="Vergrößern. Mit Android Auto" data-zoom><img src="../en-US/android-auto-01-drive.jpg" alt="Mit Android Auto" width="802" height="512" loading="lazy"></button><figcaption>Echter Screenshot einer früheren Version auf Englisch. Ein aktueller Screenshot fehlt noch.</figcaption></figure>
+      </div>
+    </section>
+    <section class="section wrap">
+      <div class="intro"><h2>Vom Smartphone ins Auto</h2><p>Speichere Adressen auf dem Smartphone. Verbinde es mit Android Auto, um dieselben Profile und Ziele zu sehen.</p></div>
+    </section>
+    <div class="section wash" id="info">
+      <div class="wrap practical">
+        <section>
+          <h2>Praktische Informationen</h2>
+          <p>Android 8 oder neuer auf dem Smartphone. Android Auto erfordert ein kompatibles Smartphone, ein kompatibles Fahrzeug oder Autoradio und eine kompatible Navi-App.</p>
+          <p>Kostenlos und ohne App-Konto. Verfügbar auf Deutsch, Englisch, Französisch, Spanisch, Italienisch und Portugiesisch.</p>
+          <p>Profile und Adressen bleiben auf deinem Smartphone gespeichert. Firebase Analytics erfasst die App-Nutzung. Das Navigationsereignis enthält weder Zielnamen noch Adressen.</p>
+          <p><a href="../privacy_policy.html">Datenschutz</a></p>
+        </section>
+        <section>
+          <h2>Häufige Fragen</h2>
+          <details><summary>Kann ich die App ohne Android Auto nutzen?</summary><p>Ja. Die Verknüpfungen funktionieren auch auf dem Smartphone mit einer kompatiblen Navi-App.</p></details>
+          <details><summary>Wie übertrage ich meine Adressen auf ein neues Smartphone?</summary><p>Exportiere und importiere eine .qdl-Sicherung. Der Import ersetzt die vorhandenen App-Daten.</p></details>
+        </section>
+      </div>
+    </div>
+    <section class="section dark">
+      <div class="wrap last"><p>Achte auf das blaue Symbol mit drei weißen Kacheln.</p><a class="button primary" href="https://play.google.com/store/apps/details?id=fr.quickdrivelauncher.app&amp;hl=de">Verfügbarkeit bei Google Play prüfen</a></div>
+    </section>
+  </main>
+  <footer class="dark">
+    <div class="wrap foot"><span>QuickDrive Launcher · DenvrStudio</span><a href="../privacy_policy.html">Datenschutz</a><a href="mailto:denvrstudio@gmail.com">Kontakt</a></div>
+  </footer>
+  <dialog class="dark" id="viewer" aria-labelledby="viewer-title">
+    <div class="viewer-bar">
+      <p id="viewer-title">Vergrößerter Screenshot</p>
+      <form method="dialog"><button type="submit" autofocus>Schließen</button></form>
+    </div>
+    <img alt="">
+  </dialog>
+  <script>
+    const viewer = document.querySelector('#viewer');
+    const enlarged = viewer.querySelector('img');
+    let activeShot;
+
+    document.querySelectorAll('[data-zoom]').forEach((shot) => {
+      shot.addEventListener('click', () => {
+        const image = shot.querySelector('img');
+        enlarged.src = image.currentSrc || image.src;
+        enlarged.alt = image.alt;
+        activeShot = shot;
+        viewer.showModal();
+      });
+    });
+
+    viewer.addEventListener('click', (event) => {
+      const area = viewer.getBoundingClientRect();
+      if (event.clientX < area.left || event.clientX > area.right ||
+          event.clientY < area.top || event.clientY > area.bottom) {
+        viewer.close();
+      }
+    });
+
+    viewer.addEventListener('close', () => {
+      enlarged.removeAttribute('src');
+      activeShot?.focus();
+    });
+  </script>
+</body>
+</html>
