@@ -53,8 +53,14 @@ Os perfis e as moradas ficam no telemóvel. O Firebase Analytics mede a utiliza�
 **Posso utilizá-la sem Android Auto?**  
 Sim. Os atalhos também funcionam no telemóvel com um GPS compatível.
 
+**Tenho de mudar de aplicação de navegação?**  
+Podes continuar a usar a tua aplicação de navegação se aceitar as moradas enviadas pelo Android ou pelo Android Auto.
+
 **Como transfiro as moradas para outro telemóvel?**  
 Exporta e importa uma cópia .qdl. A importação substitui os dados existentes.
+
+**Que idiomas estão disponíveis?**  
+Português, inglês, francês, alemão, espanhol e italiano. A aplicação escolhe automaticamente o idioma com base no idioma do sistema. Não o podes alterar manualmente na aplicação.
 
 ---
 

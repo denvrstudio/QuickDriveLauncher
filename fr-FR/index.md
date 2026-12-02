@@ -53,8 +53,14 @@ Les profils et adresses sont enregistrés sur le téléphone. Firebase Analytics
 **Puis-je l’utiliser sans Android Auto ?**  
 Oui, les raccourcis fonctionnent aussi sur le téléphone avec un GPS compatible.
 
+**Dois-je changer d’application GPS ?**  
+Vous pouvez conserver votre application de navigation si elle accepte les adresses envoyées par Android ou Android Auto.
+
 **Comment retrouver mes adresses sur un nouveau téléphone ?**  
 Exportez puis importez votre sauvegarde .qdl. L’import remplace les données présentes.
+
+**Quelles langues sont disponibles ?**  
+Français, anglais, allemand, espagnol, italien et portugais. La langue de l’application est choisie automatiquement selon la langue du système. Elle ne peut pas être modifiée manuellement dans l’application.
 
 ---
 

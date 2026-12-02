@@ -53,8 +53,14 @@ I profili e gli indirizzi sono salvati sul telefono. Firebase Analytics misura l
 **Posso usarla senza Android Auto?**  
 Sì, i collegamenti funzionano anche sul telefono con un navigatore compatibile.
 
+**Devo cambiare app di navigazione?**  
+Puoi continuare a usare la tua app di navigazione se accetta gli indirizzi inviati da Android o Android Auto.
+
 **Come trasferisco gli indirizzi su un nuovo telefono?**  
 Esporta e importa un backup .qdl. L’importazione sostituisce i dati esistenti.
+
+**Quali lingue sono disponibili?**  
+Italiano, inglese, francese, tedesco, spagnolo e portoghese. L’app seleziona automaticamente la lingua in base a quella di sistema. Non è possibile cambiarla manualmente dall’app.
 
 ---
 

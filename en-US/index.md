@@ -53,8 +53,14 @@ Profiles and addresses are stored on your phone. Firebase Analytics measures app
 **Can I use it without Android Auto?**  
 Yes. Shortcuts also work on your phone with a compatible navigation app.
 
+**Do I need to switch navigation apps?**  
+You can keep your current navigation app if it accepts addresses sent by Android or Android Auto.
+
 **How do I move my addresses to a new phone?**  
 Export and import a .qdl backup. Importing replaces the existing app data.
+
+**Which languages are available?**  
+English, French, German, Spanish, Italian, and Portuguese. The app automatically uses your system language. You can’t change it manually in the app.
 
 ---
 

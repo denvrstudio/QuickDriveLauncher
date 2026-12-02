@@ -53,8 +53,14 @@ Los perfiles y las direcciones se guardan en el móvil. Firebase Analytics mide 
 **¿Puedo usarla sin Android Auto?**  
 Sí. Los accesos directos también funcionan en el móvil con un navegador compatible.
 
+**¿Tengo que cambiar de aplicación de navegación?**  
+Puedes seguir usando tu aplicación de navegación si admite las direcciones que envían Android o Android Auto.
+
 **¿Cómo llevo mis direcciones a otro móvil?**  
 Exporta e importa una copia .qdl. La importación sustituye los datos existentes.
+
+**¿En qué idiomas está disponible?**  
+Español, inglés, francés, alemán, italiano y portugués. La aplicación selecciona el idioma automáticamente según el idioma del sistema. No puedes cambiarlo manualmente dentro de la aplicación.
 
 ---
 

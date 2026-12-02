@@ -55,8 +55,14 @@ Profile und Adressen bleiben auf deinem Smartphone gespeichert. Firebase Analyti
 **Kann ich die App ohne Android Auto nutzen?**  
 Ja. Die Verknüpfungen funktionieren auch auf dem Smartphone mit einer kompatiblen Navi-App.
 
+**Muss ich meine Navi-App wechseln?**  
+Du kannst deine bisherige Navi-App weiterverwenden, wenn sie von Android oder Android Auto gesendete Adressen öffnen kann.
+
 **Wie übertrage ich meine Adressen auf ein neues Smartphone?**  
 Exportiere und importiere eine .qdl-Sicherung. Der Import ersetzt die vorhandenen App-Daten.
+
+**Welche Sprachen sind verfügbar?**  
+Deutsch, Englisch, Französisch, Spanisch, Italienisch und Portugiesisch. Die App übernimmt automatisch die Systemsprache. Du kannst sie in der App nicht manuell ändern.
 
 ---
 
