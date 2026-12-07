@@ -8,9 +8,9 @@
 
 QuickDrive Launcher sammelt die Adressen deiner täglichen Wege an einem Ort. Speichere die Schule, das Büro, die Adresse eines Kunden oder deinen üblichen Parkplatz. Wenn du aufbrichst, genügt ein Tippen auf das gespeicherte Ziel, um die Adresse in deiner Navi-App auf dem Smartphone oder in Android Auto zu öffnen.
 
-[**Verfügbarkeit bei Google Play prüfen**](https://play.google.com/store/apps/details?id=fr.quickdrivelauncher.app)
+[**Am Test teilnehmen**](https://play.google.com/apps/testing/fr.quickdrivelauncher.app)
 
-Kostenlos. Öffentliche Verfügbarkeit noch zu bestätigen.
+Teste QuickDrive Launcher kostenlos auf deinem Android-Smartphone und mit Android Auto.
 
 <a href="../en-US/phone-01-drive.png"><img src="../en-US/phone-01-drive.png" alt="Auf deinem Smartphone" width="120"></a> <a href="../en-US/android-auto-01-drive.jpg"><img src="../en-US/android-auto-01-drive.jpg" alt="Mit Android Auto" width="420"></a>
 
@@ -66,4 +66,4 @@ Deutsch, Englisch, Französisch, Spanisch, Italienisch und Portugiesisch. Die Ap
 
 ---
 
-Achte auf das blaue Symbol mit drei weißen Kacheln. [**Verfügbarkeit bei Google Play prüfen**](https://play.google.com/store/apps/details?id=fr.quickdrivelauncher.app)
+Probiere deine Schnellzugriffe im Alltag aus und hilf uns mit deinem Feedback, die App zu verbessern. [**Am Test teilnehmen**](https://play.google.com/apps/testing/fr.quickdrivelauncher.app)

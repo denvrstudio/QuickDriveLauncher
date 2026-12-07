@@ -8,9 +8,9 @@
 
 QuickDrive Launcher rassemble vos raccourcis de déplacement au même endroit. Enregistrez l’école, le bureau, l’adresse d’un client ou votre parking habituel. Au moment de partir, touchez la destination pour l’ouvrir dans votre GPS depuis le téléphone ou Android Auto.
 
-[**Vérifier sur Google Play**](https://play.google.com/store/apps/details?id=fr.quickdrivelauncher.app)
+[**Devenir testeur**](https://play.google.com/apps/testing/fr.quickdrivelauncher.app)
 
-Gratuite. Disponibilité publique à confirmer.
+Essayez gratuitement QuickDrive Launcher sur votre téléphone Android et avec Android Auto.
 
 <a href="./phone-01-drive.png"><img src="./phone-01-drive.png" alt="Sur votre téléphone" width="120"></a> <a href="../en-US/android-auto-01-drive.jpg"><img src="../en-US/android-auto-01-drive.jpg" alt="Avec Android Auto" width="420"></a>
 
@@ -64,4 +64,4 @@ Français, anglais, allemand, espagnol, italien et portugais. La langue de l’a
 
 ---
 
-Repérez l’icône bleue aux trois tuiles blanches. [**Vérifier sur Google Play**](https://play.google.com/store/apps/details?id=fr.quickdrivelauncher.app)
+Testez vos raccourcis sur vos trajets habituels et partagez vos retours pour nous aider à améliorer l’application. [**Devenir testeur**](https://play.google.com/apps/testing/fr.quickdrivelauncher.app)

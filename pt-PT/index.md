@@ -8,9 +8,9 @@
 
 O QuickDrive Launcher reúne os atalhos para os teus destinos do dia a dia. Guarda a escola, o escritório, a morada de um cliente ou o parque de estacionamento habitual. Quando for hora de sair, toca no destino guardado para o abrir no GPS, no telemóvel ou no Android Auto.
 
-[**Verificar disponibilidade no Google Play**](https://play.google.com/store/apps/details?id=fr.quickdrivelauncher.app)
+[**Participar no teste**](https://play.google.com/apps/testing/fr.quickdrivelauncher.app)
 
-Gratuita. Disponibilidade pública por confirmar.
+Experimenta gratuitamente o QuickDrive Launcher no teu telemóvel Android e com o Android Auto.
 
 <a href="./phone-01-drive.png"><img src="./phone-01-drive.png" alt="No teu telemóvel" width="120"></a> <a href="../en-US/android-auto-01-drive.jpg"><img src="../en-US/android-auto-01-drive.jpg" alt="Com Android Auto" width="420"></a>
 
@@ -64,4 +64,4 @@ Português, inglês, francês, alemão, espanhol e italiano. A aplicação escol
 
 ---
 
-Procura o ícone azul com três mosaicos brancos. [**Verificar disponibilidade no Google Play**](https://play.google.com/store/apps/details?id=fr.quickdrivelauncher.app)
+Experimenta os atalhos nos teus percursos habituais e partilha a tua opinião para nos ajudares a melhorar a aplicação. [**Participar no teste**](https://play.google.com/apps/testing/fr.quickdrivelauncher.app)

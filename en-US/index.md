@@ -8,9 +8,9 @@
 
 QuickDrive Launcher brings your daily destination shortcuts together. Save the school, the office, a client’s address, or your usual parking spot. When it’s time to go, tap the saved destination to open it in your navigation app from your phone or Android Auto.
 
-[**Check Google Play availability**](https://play.google.com/store/apps/details?id=fr.quickdrivelauncher.app)
+[**Join the test**](https://play.google.com/apps/testing/fr.quickdrivelauncher.app)
 
-Free. Public availability to be confirmed.
+Try QuickDrive Launcher for free on your Android phone and with Android Auto.
 
 <a href="./phone-01-drive.png"><img src="./phone-01-drive.png" alt="On your phone" width="120"></a> <a href="../en-US/android-auto-01-drive.jpg"><img src="../en-US/android-auto-01-drive.jpg" alt="With Android Auto" width="420"></a>
 
@@ -64,4 +64,4 @@ English, French, German, Spanish, Italian, and Portuguese. The app automatically
 
 ---
 
-Look for the blue icon with three white tiles. [**Check Google Play availability**](https://play.google.com/store/apps/details?id=fr.quickdrivelauncher.app)
+Try your shortcuts on everyday trips and share your feedback to help us improve the app. [**Join the test**](https://play.google.com/apps/testing/fr.quickdrivelauncher.app)

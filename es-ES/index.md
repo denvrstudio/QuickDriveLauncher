@@ -8,9 +8,9 @@
 
 QuickDrive Launcher reúne los accesos directos a tus destinos habituales. Guarda el colegio, la oficina, la dirección de un cliente o tu aparcamiento de siempre. Cuando llegue el momento de salir, toca el destino guardado para abrirlo en el navegador desde el móvil o Android Auto.
 
-[**Consultar disponibilidad en Google Play**](https://play.google.com/store/apps/details?id=fr.quickdrivelauncher.app)
+[**Unirme a la prueba**](https://play.google.com/apps/testing/fr.quickdrivelauncher.app)
 
-Gratis. Disponibilidad pública por confirmar.
+Prueba gratis QuickDrive Launcher en tu móvil Android y con Android Auto.
 
 <a href="./phone-01-drive.png"><img src="./phone-01-drive.png" alt="En tu móvil" width="120"></a> <a href="../en-US/android-auto-01-drive.jpg"><img src="../en-US/android-auto-01-drive.jpg" alt="Con Android Auto" width="420"></a>
 
@@ -64,4 +64,4 @@ Español, inglés, francés, alemán, italiano y portugués. La aplicación sele
 
 ---
 
-Busca el icono azul con tres mosaicos blancos. [**Consultar disponibilidad en Google Play**](https://play.google.com/store/apps/details?id=fr.quickdrivelauncher.app)
+Prueba tus accesos directos en tus trayectos habituales y comparte tus impresiones para ayudarnos a mejorar la aplicación. [**Unirme a la prueba**](https://play.google.com/apps/testing/fr.quickdrivelauncher.app)
