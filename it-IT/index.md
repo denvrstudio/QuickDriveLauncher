@@ -18,15 +18,16 @@ Prova gratis QuickDrive Launcher sul tuo telefono Android e con Android Auto.
 
 - Separa le destinazioni personali, di lavoro e di viaggio con i profili.
 - Personalizza nomi e icone, riordina le destinazioni e scegli tra riquadri grandi, medi o una lista.
-- Condividi una destinazione con un’altra app o copiala in un altro profilo.
-- Esporta e ripristina i dati con backup .qdl e protezione facoltativa tramite password.
+- In Impostazioni → Schermo, scegli il tema Automatico, Chiaro o Scuro sul telefono. Il tema vale per tutti i profili. Android Auto segue il tema dell’auto e ha un’impostazione separata per le dimensioni delle destinazioni.
+- Condividi una destinazione con un’altra app o copiala in un altro profilo. Importa un luogo o un link da una mappa condividendolo con QuickDrive Launcher da un’altra app, poi salvalo nel profilo che preferisci.
+- Sul telefono, apri Impostazioni → Dati per esportare un backup .qdl con password facoltativa o ripristinare un backup .qdl, .qdlbackup o .json. L’importazione sostituisce i dati esistenti.
 
 ## Sul tuo telefono
 
-<a href="./phone-01-drive.png"><img src="./phone-01-drive.png" alt="In viaggio" width="250"></a> <a href="./phone-02-manage.png"><img src="./phone-02-manage.png" alt="Gestisci" width="250"></a>
+<a href="./phone-01-drive.png"><img src="./phone-01-drive.png" alt="In viaggio" width="250"></a> <a href="./phone-02-manage.png"><img src="./phone-02-manage.png" alt="Destinazioni" width="250"></a>
 
 - **In viaggio** — Riconosci una destinazione dalla sua icona e apri l’indirizzo nel navigatore.
-- **Gestisci** — Controlla, modifica, copia o condividi le destinazioni del profilo.
+- **Destinazioni** — Controlla, modifica, copia o condividi le destinazioni del profilo.
 
 ## Con Android Auto
 

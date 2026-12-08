@@ -18,17 +18,18 @@ Teste QuickDrive Launcher kostenlos auf deinem Android-Smartphone und mit Androi
 
 - Organisiere private, berufliche und Reiseziele in eigenen Profilen.
 - Vergib Namen und Symbole, sortiere deine Ziele und wähle zwischen großen Kacheln, mittleren Kacheln und einer Liste.
-- Teile ein Ziel mit einer anderen App oder kopiere es in ein anderes Profil.
-- Exportiere und importiere deine Daten als .qdl-Sicherung mit optionalem Passwortschutz.
+- Wähle auf dem Smartphone unter Einstellungen → Anzeige das Design Automatisch, Hell oder Dunkel. Das Design gilt für alle Profile. Android Auto folgt dem Fahrzeugdesign und hat eine eigene Einstellung für die Zielgröße.
+- Teile ein Ziel mit einer anderen App oder kopiere es in ein anderes Profil. Importiere einen Ort oder Kartenlink, indem du ihn aus einer anderen App mit QuickDrive Launcher teilst, und speichere ihn im gewünschten Profil.
+- Öffne auf dem Smartphone Einstellungen → Daten, um eine .qdl-Sicherung mit optionalem Passwortschutz zu exportieren oder eine .qdl-, .qdlbackup- oder .json-Sicherung wiederherzustellen. Der Import ersetzt die vorhandenen App-Daten.
 
 ## Auf deinem Smartphone
 
-<a href="../en-US/phone-01-drive.png"><img src="../en-US/phone-01-drive.png" alt="Losfahren" width="250"></a> <a href="../en-US/phone-02-manage.png"><img src="../en-US/phone-02-manage.png" alt="Verwalten" width="250"></a>
+<a href="../en-US/phone-01-drive.png"><img src="../en-US/phone-01-drive.png" alt="Losfahren" width="250"></a> <a href="../en-US/phone-02-manage.png"><img src="../en-US/phone-02-manage.png" alt="Ziele" width="250"></a>
 
 *Smartphone-Screenshots auf Englisch. Deutsche Screenshots fehlen noch.*
 
 - **Losfahren** — Erkenne dein Ziel am Symbol und öffne seine Adresse in deiner Navi-App.
-- **Verwalten** — Prüfe, bearbeite, kopiere oder teile die Ziele des Profils.
+- **Ziele** — Prüfe, bearbeite, kopiere oder teile die Ziele des Profils.
 
 ## Mit Android Auto
 

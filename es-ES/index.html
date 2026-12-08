@@ -61,6 +61,7 @@
     .primary:hover { background: #9deec4; }
     .hero .availability, .availability { font-size: .875rem; margin-top: .75rem; }
     .showcase { min-width: 0; display: grid; grid-template-columns: minmax(0, .37fr) minmax(0, 1fr); align-items: center; gap: clamp(.55rem, 2.3vw, 1.75rem); }
+    .hero-dashboard { display: block; width: 100%; height: auto; border-radius: 1.25rem; margin-bottom: 1.25rem; }
     .showcase figure { min-width: 0; }
     .showcase figcaption { font-size: .875rem; text-align: center; margin-top: .7rem; }
     .shot { display: block; position: relative; width: 100%; padding: 0; color: white; background: #131b2b; border: 0; box-shadow: 0 .7rem 1.5rem #09142635; }
@@ -137,6 +138,27 @@
       .points { gap: 1.25rem; }
       .points h3 { font-size: 1.1rem; }
     }
+    /* Consistent sizing across translations and screen widths. */
+    h1 { font-size: clamp(2.1rem, 4.4vw, 4rem); max-width: 18ch; overflow-wrap: anywhere; }
+    h2, .practical h2, .last h2 { font-size: clamp(1.75rem, 3vw, 2.65rem); line-height: 1.15; }
+    h3, .points h3 { font-size: clamp(1.1rem, 1.3vw, 1.25rem); line-height: 1.25; }
+    .hero p, .intro p { font-size: clamp(1rem, 1.1vw, 1.125rem); line-height: 1.6; max-width: 60ch; }
+    .hero > div, .phone-section > *, .car-section > *, .practical > * { min-width: 0; }
+    .hero-dashboard { width: 100%; height: auto; margin: 0; border-radius: clamp(.75rem, 2vw, 1.25rem); }
+    .gallery .shot { width: min(100%, 17rem); }
+    .gallery figcaption { max-width: 25rem; margin-inline: auto; font-size: .95rem; line-height: 1.5; }
+    .car-section figure, .car-section .shot { width: 100%; max-width: 50rem; }
+    .bar nav a, .button { min-height: 2.75rem; }
+    @media (max-width: 36rem) {
+      .hero h1 { max-width: none; }
+      .hero-dashboard { width: 100%; }
+      .points { grid-template-columns: 1fr; }
+      .gallery { justify-items: center; }
+      .gallery figure { width: 100%; }
+      .actions .button { width: 100%; }
+    }
+    .play-logo { display: block; width: 7rem; height: auto; max-width: 100%; }
+    .button.primary { flex-wrap: wrap; }
   </style>
 </head>
 <body>
@@ -150,7 +172,7 @@
         <a href="#info">Información práctica</a>
       </nav>
       <nav aria-label="Idiomas">
-        <a href="../index.html" lang="fr" hreflang="fr-FR">Français</a>
+        <a href="../index.html?lang=fr" lang="fr" hreflang="fr-FR">Français</a>
         <a href="../en-US/index.html" lang="en" hreflang="en-US">English</a>
         <a href="../it-IT/index.html" lang="it" hreflang="it-IT">Italiano</a>
         <a href="../es-ES/index.html" lang="es" hreflang="es-ES" aria-current="page">Español</a>
@@ -162,12 +184,12 @@
         <div class="product-mark"><img class="brand-icon" src="../assets/app-icon-512.png" alt="" width="512" height="512">QuickDrive Launcher</div>
         <h1>Tus direcciones habituales en un solo lugar, en Android y Android Auto.</h1>
         <p>QuickDrive Launcher reúne los accesos directos a tus destinos habituales. Guarda el colegio, la oficina, la dirección de un cliente o tu aparcamiento de siempre. Cuando llegue el momento de salir, toca el destino guardado para abrirlo en el navegador desde el móvil o Android Auto.</p>
-        <div class="actions"><a class="button primary" href="https://play.google.com/apps/testing/fr.quickdrivelauncher.app">Unirme a la prueba</a><a href="#phone">Ver capturas</a></div>
+        <div class="actions"><a class="button primary" href="https://play.google.com/apps/testing/fr.quickdrivelauncher.app"><img src="https://www.gstatic.com/android/market_images/web/play_prism_hlock_2x.png" alt="Google Play" class="play-logo"> Unirme a la prueba en Google Play</a><a href="#phone">Ver capturas</a></div>
         <p class="availability">Prueba gratis QuickDrive Launcher en tu móvil Android y con Android Auto.</p>
       </div>
-      <div class="showcase">
-        <figure><button class="shot phone" type="button" aria-label="Ampliar. En ruta" data-zoom><img src="phone-01-drive.png" alt="En ruta" width="1080" height="2340" loading="eager"></button><figcaption>Móvil Android</figcaption></figure>
-        <figure><button class="shot car" type="button" aria-label="Ampliar. Con Android Auto" data-zoom><img src="../en-US/android-auto-01-drive.jpg" alt="Con Android Auto" width="802" height="512" loading="eager"></button><figcaption>Android Auto · Captura de archivo</figcaption></figure>
+      <div>
+        <img class="hero-dashboard" src="../assets/android-auto-phone-dashboard.png" alt="QuickDrive Launcher en la pantalla Android Auto de un coche" width="1752" height="897">
+
       </div>
     </div>
   </header>
@@ -177,8 +199,9 @@
       <ul class="points">
         <li><p>Separa los destinos personales, de trabajo y de viaje con perfiles.</p></li>
         <li><p>Personaliza los nombres y los iconos, reordena los destinos y elige entre iconos grandes, medianos o una lista.</p></li>
-        <li><p>Comparte un destino con otra aplicación o cópialo a otro perfil.</p></li>
-        <li><p>Exporta y restaura tus datos con copias .qdl y protección opcional por contraseña.</p></li>
+        <li><p>En Ajustes → Pantalla, elige el tema Automático, Claro u Oscuro en el móvil. El tema se aplica a todos los perfiles. Android Auto sigue el tema del coche y tiene su propio ajuste de tamaño de los destinos.</p></li>
+        <li><p>Comparte un destino con otra aplicación o cópialo a otro perfil. Importa un lugar o un enlace de mapa compartiéndolo con QuickDrive Launcher desde otra aplicación y guárdalo en el perfil que elijas.</p></li>
+        <li><p>En el móvil, abre Ajustes → Datos para exportar una copia .qdl con contraseña opcional o restaurar una copia .qdl, .qdlbackup o .json. La importación sustituye los datos existentes.</p></li>
       </ul>
     </section>
     <section class="section wash" id="phone">
@@ -186,7 +209,7 @@
         <div class="intro"><h2>En tu móvil</h2></div>
         <div class="gallery">
           <figure><button class="shot phone" type="button" aria-label="Ampliar. En ruta" data-zoom><img src="phone-01-drive.png" alt="En ruta" width="1080" height="2340" loading="lazy"></button><figcaption><strong>En ruta</strong>Identifica un destino por su icono y abre su dirección en el navegador.</figcaption></figure>
-          <figure><button class="shot phone" type="button" aria-label="Ampliar. Gestionar" data-zoom><img src="phone-02-manage.png" alt="Gestionar" width="1080" height="2340" loading="lazy"></button><figcaption><strong>Gestionar</strong>Consulta, edita, copia o comparte los destinos del perfil.</figcaption></figure>
+          <figure><button class="shot phone" type="button" aria-label="Ampliar. Destinos" data-zoom><img src="phone-02-manage.png" alt="Destinos" width="1080" height="2340" loading="lazy"></button><figcaption><strong>Destinos</strong>Consulta, edita, copia o comparte los destinos del perfil.</figcaption></figure>
         </div>
       </div>
     </section>
@@ -218,7 +241,7 @@
       </div>
     </div>
     <section class="section dark">
-      <div class="wrap last"><p>Prueba tus accesos directos en tus trayectos habituales y comparte tus impresiones para ayudarnos a mejorar la aplicación.</p><a class="button primary" href="https://play.google.com/apps/testing/fr.quickdrivelauncher.app">Unirme a la prueba</a></div>
+      <div class="wrap last"><p>Prueba tus accesos directos en tus trayectos habituales y comparte tus impresiones para ayudarnos a mejorar la aplicación.</p><a class="button primary" href="https://play.google.com/apps/testing/fr.quickdrivelauncher.app"><img src="https://www.gstatic.com/android/market_images/web/play_prism_hlock_2x.png" alt="Google Play" class="play-logo"> Unirme a la prueba en Google Play</a></div>
     </section>
   </main>
   <footer class="dark">

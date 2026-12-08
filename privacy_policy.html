@@ -46,7 +46,7 @@
 
     <p>DenvrStudio uses <strong>Google Analytics for Firebase</strong> to understand how QuickDrive Launcher is used. The SDK sends Google an app installation identifier, usage events such as app opens and sessions, and approximate location derived from the IP address. These data are encrypted in transit. QuickDrive Launcher disables collection of the Android advertising ID. <a href="https://support.google.com/analytics/answer/11582702?hl=en">Google Analytics for Firebase data collection</a></p>
 
-    <p>When QuickDrive Launcher sends a destination to a navigation app, it logs the <code>navigation_requested</code> event. This event records whether the request came from the phone or Android Auto. It does not include the profile name, destination name, or address.</p>
+    <p>QuickDrive Launcher records whether it is opened on the phone or Android Auto, the destination layout used (large tiles, medium tiles, or list), successful destination creation through the editor, and navigation requests and failures. Navigation failures contain only a predefined technical category, such as a missing address or an unavailable navigation app. An accepted navigation request does not confirm that guidance started. These events do not include profile names, destination names, addresses, destination identifiers, or raw error messages.</p>
 
     <h3>Data retention and privacy requests</h3>
 
