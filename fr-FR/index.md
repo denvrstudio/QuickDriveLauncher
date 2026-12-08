@@ -16,11 +16,36 @@ Essayez gratuitement QuickDrive Launcher sur votre téléphone Android et avec A
 
 ## Ce que vous y gagnez
 
-- Séparez vos destinations personnelles, professionnelles et de voyage avec des profils.
-- Personnalisez les noms et icônes, réorganisez vos destinations et choisissez de grandes tuiles, des tuiles moyennes ou une liste.
-- Dans Paramètres → Affichage, réglez le thème du téléphone sur Automatique, Clair ou Sombre. Ce choix s’applique à tous les profils. Android Auto suit le thème du véhicule et dispose de son propre réglage de taille des destinations.
-- Partagez une destination avec une autre application ou copiez-la dans un autre profil. Importez un lieu ou un lien de carte en le partageant avec QuickDrive Launcher depuis une autre application, puis enregistrez-le dans le profil de votre choix.
-- Sur le téléphone, ouvrez Paramètres → Données pour exporter une sauvegarde .qdl, avec un mot de passe facultatif, ou restaurer une sauvegarde .qdl, .qdlbackup ou .json. L’import remplace les données présentes.
+Marre de chercher un favori dans Waze ou Google Maps ? QuickDrive Launcher regroupe vos lieux dans des profils faciles à retrouver. Classez-les à votre façon, puis ouvrez leur adresse dans votre GPS depuis le téléphone ou Android Auto.
+
+- **Regroupez vos destinations** — Perso, travail, vacances. Répartissez vos lieux dans des profils et associez une icône à chaque destination pour la reconnaître rapidement.
+- **Triez d’un simple geste** — Sur le téléphone, maintenez et glissez vos destinations ou vos profils pour placer les plus utiles en premier.
+- **Importez et repartagez** — Recevez un lieu ou un lien de carte depuis le partage d’une autre application. Enregistrez-le dans un profil, puis partagez sa destination si besoin.
+- **Gardez votre GPS habituel** — Touchez une destination pour transmettre son adresse à une application compatible, comme Waze ou Google Maps. Votre GPS prend en charge le trajet.
+
+Retrouvez les mêmes profils et destinations dans Android Auto. La plupart des commandes de gestion sont aussi disponibles sur l’écran de la voiture, notamment l’ajout, la modification, la copie, la suppression et le réordonnancement avec les commandes de l’interface. Préparez vos adresses et effectuez les modifications à l’arrêt. L’import, le partage et les sauvegardes se gèrent sur le téléphone.
+
+## Du matin au prochain rendez-vous
+
+- **Le matin, pour l’école** — Ouvrez votre profil personnel et touchez l’école. Retrouvez le bon raccourci sans parcourir tous vos favoris.
+- **Au travail, entre deux rendez-vous** — Importez l’adresse reçue dans un message dans votre profil professionnel. Vous la retrouvez ensuite sur le téléphone et dans Android Auto.
+- **Le week-end, pour changer d’air** — Regroupez vos lieux dans un profil de voyage et placez les prochains arrêts en tête. Repartagez une destination depuis le téléphone à vos proches.
+
+## Pourquoi QuickDrive Launcher ?
+
+L’objectif est simple. Rassembler vos adresses, les organiser clairement et les retrouver au moment de partir. Une application facile à utiliser au quotidien, avec vos profils sur le téléphone et Android Auto.
+
+**Est-ce gratuit ? Faut-il un compte ?**
+
+QuickDrive Launcher est gratuit et ne demande pas de compte dans l’application. Le lien Google Play permet actuellement de rejoindre le programme de test.
+
+**Fonctionne-t-elle sans Internet ?**
+
+Les profils et destinations sont stockés sur le téléphone. La consultation et l’organisation utilisent ces données locales. L’import de liens, les mesures d’utilisation et le trajet dans votre GPS peuvent nécessiter une connexion.
+
+**Quelles données sont collectées ?**
+
+Les profils et adresses restent sur votre téléphone. Une adresse est transmise au GPS ou à l’application choisie lors d’une navigation ou d’un partage. Firebase Analytics mesure l’utilisation de l’app sans inclure les noms ou adresses dans les événements de navigation. Consultez la politique de confidentialité pour les détails.
 
 ## Sur votre téléphone
 

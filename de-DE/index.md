@@ -16,11 +16,36 @@ Teste QuickDrive Launcher kostenlos auf deinem Android-Smartphone und mit Androi
 
 ## Deine Vorteile
 
-- Organisiere private, berufliche und Reiseziele in eigenen Profilen.
-- Vergib Namen und Symbole, sortiere deine Ziele und wähle zwischen großen Kacheln, mittleren Kacheln und einer Liste.
-- Wähle auf dem Smartphone unter Einstellungen → Anzeige das Design Automatisch, Hell oder Dunkel. Das Design gilt für alle Profile. Android Auto folgt dem Fahrzeugdesign und hat eine eigene Einstellung für die Zielgröße.
-- Teile ein Ziel mit einer anderen App oder kopiere es in ein anderes Profil. Importiere einen Ort oder Kartenlink, indem du ihn aus einer anderen App mit QuickDrive Launcher teilst, und speichere ihn im gewünschten Profil.
-- Öffne auf dem Smartphone Einstellungen → Daten, um eine .qdl-Sicherung mit optionalem Passwortschutz zu exportieren oder eine .qdl-, .qdlbackup- oder .json-Sicherung wiederherzustellen. Der Import ersetzt die vorhandenen App-Daten.
+Suchst du deine Favoriten immer wieder in Waze oder Google Maps? QuickDrive Launcher sammelt deine Orte in übersichtlichen Profilen. Ordne sie nach deinen Bedürfnissen und öffne Adressen in deiner Navi-App, auf dem Smartphone oder in Android Auto.
+
+- **Ziele zusammenfassen** — Privat, Arbeit, Urlaub. Ordne Orte nach Profilen und gib jedem Ziel ein leicht erkennbares Symbol.
+- **Mit einer Geste sortieren** — Halte auf dem Smartphone ein Ziel oder Profil gedrückt und ziehe es an die gewünschte Stelle.
+- **Importieren und weiterteilen** — Empfange einen Ort oder Kartenlink über das Teilen-Menü einer anderen App. Speichere ihn in einem Profil und teile das Ziel bei Bedarf weiter.
+- **Deine Navi-App behalten** — Tippe auf ein Ziel, um die Adresse an eine kompatible App wie Waze oder Google Maps zu senden. Deine Navi-App übernimmt die Route.
+
+Nutze dieselben Profile und Ziele in Android Auto. Die meisten Verwaltungsbefehle sind auch auf dem Fahrzeugdisplay verfügbar, darunter Hinzufügen, Bearbeiten, Kopieren, Löschen und Sortieren über die Bedienelemente. Bereite Adressen und Änderungen im geparkten Fahrzeug vor. Import, Teilen und Sicherungen erfolgen auf dem Smartphone.
+
+## Vom Schulweg zum nächsten Termin
+
+- **Morgens zur Schule** — Öffne dein privates Profil und tippe auf die Schule. Finde den Eintrag, ohne alle Favoriten zu durchsuchen.
+- **Bei der Arbeit, zwischen Terminen** — Importiere eine Adresse aus einer Nachricht in dein Arbeitsprofil. Du findest sie auf dem Smartphone und in Android Auto wieder.
+- **Am Wochenende ins Freie** — Sammle Orte in einem Reiseprofil und schiebe die nächsten Stopps nach oben. Teile ein Ziel vom Smartphone mit Freunden.
+
+## Warum QuickDrive Launcher?
+
+Ein einfaches Ziel. Adressen sammeln, übersichtlich ordnen und beim Losfahren wiederfinden. Eine App für den Alltag, mit deinen Profilen auf dem Smartphone und in Android Auto.
+
+**Ist die App kostenlos? Brauche ich ein Konto?**
+
+QuickDrive Launcher ist kostenlos und benötigt kein App-Konto. Über den Google-Play-Link kannst du derzeit am Testprogramm teilnehmen.
+
+**Funktioniert die App ohne Internet?**
+
+Profile und Ziele liegen auf deinem Smartphone und lassen sich lokal ansehen und ordnen. Der Import von Links, Nutzungsanalysen und die Navigation können eine Verbindung benötigen.
+
+**Welche Daten werden erfasst?**
+
+Profile und Adressen bleiben auf deinem Smartphone. Beim Navigieren oder Teilen wird die Adresse an die gewählte App übergeben. Firebase Analytics misst die Nutzung ohne Zielnamen oder Adressen in Navigationsereignissen. Details stehen in der Datenschutzerklärung.
 
 ## Auf deinem Smartphone
 

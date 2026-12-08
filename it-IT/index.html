@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="description" content="I tuoi indirizzi di ogni giorno in un solo posto, su Android e Android Auto.">
   <title>QuickDrive Launcher – I tuoi indirizzi di ogni giorno in un solo posto, su Android e Android Auto.</title>
-  <link rel="icon" type="image/png" href="../assets/app-icon-512.png">
+  <link rel="icon" type="image/svg+xml" href="../assets/app-icon.svg">
   <style>
     :root {
       color-scheme: light;
@@ -46,13 +46,13 @@
     .dark a:not(.button) { color: inherit; }
     .bar { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: .55rem 1.5rem; padding-block: 1.05rem; border-bottom: 1px solid #344562; }
     .brand { display: inline-flex; gap: .7rem; align-items: center; font-weight: 750; text-decoration: none; }
-    .brand-icon { width: 2.45rem; height: auto; border-radius: .56rem; flex: none; }
+    .brand-icon { width: 2.45rem; height: auto; flex: none; }
     .bar nav { display: flex; flex-wrap: wrap; gap: .2rem 1rem; font-size: .92rem; }
     .bar nav a { display: flex; align-items: center; min-height: 2.75rem; text-decoration: none; }
     .bar nav a:hover { text-decoration: underline; }
     .hero { display: grid; grid-template-columns: minmax(0, .88fr) minmax(0, 1.12fr); align-items: center; gap: clamp(1.7rem, 4vw, 4.5rem); padding-block: clamp(2.7rem, 7vw, 6.5rem); }
     .product-mark { display: flex; align-items: center; gap: .8rem; margin-bottom: 1.35rem; color: #f5f8ff; font-weight: 700; }
-    .product-mark .brand-icon { width: 4rem; border-radius: .95rem; }
+    .product-mark .brand-icon { width: 4rem; }
     .hero p { margin-top: 1.25rem; max-width: 39ch; font-size: clamp(1rem, 1.6vw, 1.2rem); }
     .actions { display: flex; flex-wrap: wrap; align-items: center; gap: .75rem 1.1rem; margin-top: 1.65rem; }
     .button { display: inline-flex; align-items: center; justify-content: center; gap: .55rem; min-height: 3rem; padding: .65rem 1rem; border-radius: .65rem; text-decoration: none; font-weight: 750; }
@@ -71,22 +71,22 @@
     .shot:hover { border-color: #7084a4; }
     .zoom { display: grid; place-items: center; width: 1.8rem; height: 1.8rem; margin: .25rem .25rem 0 auto; border-radius: 50%; color: #162645; background: #f2f6ff; pointer-events: none; }
     .zoom svg { width: 1.1rem; height: 1.1rem; }
-    .section { padding-block: clamp(3rem, 6.5vw, 6rem); }
-    .intro { max-width: 48rem; margin-bottom: clamp(1.55rem, 4vw, 2.75rem); }
+    .section { padding-block: clamp(1.75rem, 3.5vw, 3rem); }
+    .intro { max-width: 48rem; margin-bottom: clamp(1rem, 2vw, 1.5rem); }
     .intro p { color: var(--muted); font-size: 1.08rem; margin-top: .85rem; max-width: 57ch; }
     .points { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 1.5rem; }
     .points li { border-top: 2px solid #b2c7ee; padding-top: 1.25rem; }
     .points svg { width: 2.25rem; height: 2.25rem; display: block; padding: .39rem; color: var(--brand); background: #e6eefb; border-radius: .6rem; margin-bottom: .85rem; }
     .points p { color: var(--muted); margin-top: .5rem; }
     .wash { background: var(--wash); }
-    .phone-section { display: grid; grid-template-columns: minmax(0, .7fr) minmax(0, 1fr); align-items: start; gap: clamp(1.5rem, 5vw, 4.5rem); }
+    .phone-section { display: grid; grid-template-columns: minmax(0, .7fr) minmax(0, 1fr); align-items: start; gap: clamp(1.25rem, 3vw, 2.5rem); }
     .phone-section .intro { margin-bottom: 0; }
-    .gallery { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: clamp(1rem, 3vw, 2.5rem); }
+    .gallery { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: clamp(.85rem, 2vw, 1.5rem); }
     .gallery figure { min-width: 0; }
-    .gallery .shot { max-width: 17rem; margin-inline: auto; }
+    .gallery .shot { max-width: 12rem; margin-inline: auto; }
     figcaption { margin-top: 1rem; color: var(--muted); }
     figcaption strong { display: block; color: var(--ink); margin-bottom: .16rem; }
-    .car-section { display: grid; grid-template-columns: minmax(0, .63fr) minmax(0, 1fr); align-items: center; gap: clamp(1.5rem, 5vw, 4rem); }
+    .car-section { display: grid; grid-template-columns: minmax(0, .63fr) minmax(0, 1fr); align-items: center; gap: clamp(1.25rem, 3vw, 2.5rem); }
     .car-section .intro { margin-bottom: 0; }
     .car-section .intro p { color: var(--pale); }
     .car-section .shot { max-width: 50.125rem; }
@@ -95,7 +95,7 @@
     .steps { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); list-style: none; margin: 0; padding: 0; gap: 1.35rem; }
     .steps li { border-left: 3px solid #a9bfeb; padding: .15rem 0 .15rem 1rem; }
     .steps p { margin-top: .5rem; color: var(--muted); }
-    .practical { display: grid; grid-template-columns: minmax(0, .9fr) minmax(0, 1.1fr); gap: clamp(2.2rem, 6vw, 5rem); }
+    .practical { display: grid; grid-template-columns: minmax(0, .9fr) minmax(0, 1.1fr); gap: clamp(1.5rem, 3vw, 2.5rem); }
     .practical h2 { font-size: clamp(1.85rem, 3.3vw, 2.6rem); margin-bottom: 1.3rem; }
     .facts > div, details { padding-block: .85rem; border-top: 1px solid #bbcbe2; }
     dt, summary { font-weight: 750; }
@@ -140,14 +140,14 @@
     }
     /* Consistent sizing across translations and screen widths. */
     h1 { font-size: clamp(2.1rem, 4.4vw, 4rem); max-width: 18ch; overflow-wrap: anywhere; }
-    h2, .practical h2, .last h2 { font-size: clamp(1.75rem, 3vw, 2.65rem); line-height: 1.15; }
+    h2, .practical h2, .last h2 { font-size: clamp(1.5rem, 2.5vw, 2.1rem); line-height: 1.15; }
     h3, .points h3 { font-size: clamp(1.1rem, 1.3vw, 1.25rem); line-height: 1.25; }
     .hero p, .intro p { font-size: clamp(1rem, 1.1vw, 1.125rem); line-height: 1.6; max-width: 60ch; }
     .hero > div, .phone-section > *, .car-section > *, .practical > * { min-width: 0; }
     .hero-dashboard { width: 100%; height: auto; margin: 0; border-radius: clamp(.75rem, 2vw, 1.25rem); }
-    .gallery .shot { width: min(100%, 17rem); }
+    .gallery .shot { width: min(100%, 12rem); }
     .gallery figcaption { max-width: 25rem; margin-inline: auto; font-size: .95rem; line-height: 1.5; }
-    .car-section figure, .car-section .shot { width: 100%; max-width: 50rem; }
+    .car-section figure, .car-section .shot { width: 100%; max-width: 36rem; margin-inline: auto; }
     .bar nav a, .button { min-height: 2.75rem; }
     @media (max-width: 36rem) {
       .hero h1 { max-width: none; }
@@ -159,13 +159,39 @@
     }
     .play-logo { display: block; width: 7rem; height: auto; max-width: 100%; }
     .button.primary { flex-wrap: wrap; }
+    .beta-badge { display: inline-block; padding: .3rem .85rem; margin-bottom: .65rem; border: 1px solid #708ab9; border-radius: 2rem; color: var(--mint); font-weight: 700; font-size: .9rem; }
+    .hero { grid-template-columns: minmax(0, .9fr) minmax(0, 1.3fr); gap: clamp(1.25rem, 3vw, 2.5rem); padding-block: clamp(1.5rem, 3vw, 2.5rem); }
+    .hero > div:first-child { width: 100%; text-align: left; }
+    .hero .actions { justify-content: flex-start; margin-top: 1rem; }
+    .hero h1 { font-size: clamp(1.9rem, 3vw, 2.65rem); max-width: 27ch; }
+    .hero p { margin-top: .75rem; max-width: 65ch; font-size: 1rem; line-height: 1.5; }
+    .hero .availability { font-size: .875rem; }
+    .hero .beta-pitch { color: #f5f8ff; font-weight: 600; }
+    .hero-dashboard { width: 100%; }
+    .hero .download-qr { margin-top: 1rem; text-align: left; }
+    .hero .download-qr img { width: 5rem; height: 5rem; }
+    .last > div:first-child { max-width: 45rem; }
+    @media (max-width: 36rem) { .hero .product-mark { margin-bottom: 1rem; } .hero h1 { max-width: none; } }
+    .download-qr { display: flex; align-items: center; gap: 1rem; margin-top: 1.5rem; max-width: 24rem; font-size: .9rem; }
+    .download-qr img { width: 7rem; height: 7rem; border-radius: .5rem; flex: none; }
+    .creator-note { max-width: 65ch; margin-top: 1.25rem; padding-top: 1rem; border-top: 1px solid var(--line); }
+    .creator-note p { color: var(--muted); margin-top: .5rem; }
+    @media (max-width: 56rem) {
+      .hero { grid-template-columns: minmax(0, 1fr); gap: 1.25rem; }
+      .hero > div:last-child { width: min(100%, 42rem); margin-inline: auto; }
+      .download-qr { display: none; }
+    }
+    @media (max-width: 36rem) {
+      .gallery .shot { width: min(100%, 11rem); }
+      .gallery { gap: 1.25rem; }
+    }
   </style>
 </head>
 <body>
   <a class="skip" href="#content">Vai al contenuto</a>
   <header class="dark" id="top">
     <div class="wrap bar">
-      <a class="brand" href="#top"><img class="brand-icon" src="../assets/app-icon-512.png" alt="" width="512" height="512">QuickDrive Launcher</a>
+      <a class="brand" href="#top"><img class="brand-icon" src="../assets/app-icon.svg" alt="" width="512" height="512">QuickDrive Launcher</a>
       <nav aria-label="Sezioni">
         <a href="#phone">Telefono Android</a>
         <a href="#car">Android Auto</a>
@@ -181,11 +207,13 @@
     </div>
     <div class="wrap hero">
       <div>
-        <div class="product-mark"><img class="brand-icon" src="../assets/app-icon-512.png" alt="" width="512" height="512">QuickDrive Launcher</div>
-        <h1>I tuoi indirizzi di ogni giorno in un solo posto, su Android e Android Auto.</h1>
-        <p>QuickDrive Launcher riunisce i collegamenti alle destinazioni di tutti i giorni. Salva la scuola, l’ufficio, l’indirizzo di un cliente o il tuo parcheggio abituale. Quando è ora di partire, tocca la destinazione salvata per aprirla nel navigatore dal telefono o da Android Auto.</p>
-        <div class="actions"><a class="button primary" href="https://play.google.com/apps/testing/fr.quickdrivelauncher.app"><img src="https://www.gstatic.com/android/market_images/web/play_prism_hlock_2x.png" alt="Google Play" class="play-logo"> Partecipa al test su Google Play</a><a href="#phone">Guarda le schermate</a></div>
-        <p class="availability">Prova gratis QuickDrive Launcher sul tuo telefono Android e con Android Auto.</p>
+        <span class="beta-badge">Versione beta · Cerchiamo tester</span>
+        <h1>Meno ricerche. Partenze più semplici.</h1>
+        <p class="beta-pitch">Prova QuickDrive Launcher nei tuoi tragitti quotidiani. I tuoi commenti ci aiuteranno a rendere le destinazioni più facili da trovare sul telefono e Android Auto.</p>
+        <p>Stanco di cercare un preferito in Waze o Google Maps? QuickDrive Launcher riunisce i tuoi luoghi in profili facili da trovare. Organizzali a modo tuo e apri un indirizzo nel navigatore dal telefono o da Android Auto.</p>
+        <div class="actions"><a class="button primary" href="https://play.google.com/apps/testing/fr.quickdrivelauncher.app"><img src="https://www.gstatic.com/android/market_images/web/play_prism_hlock_2x.png" alt="Google Play" class="play-logo"> <span>Partecipa alla beta</span></a><a href="#phone">Guarda le schermate</a></div>
+        <p class="availability">Gratis • Senza account nell’app • Disponibile in 6 lingue</p>
+        <a class="download-qr" href="https://play.google.com/apps/testing/fr.quickdrivelauncher.app"><img src="../assets/google-play-test-qr.png" width="180" height="180" alt="QR code Google Play"><span>Scansiona per partecipare al test Google Play</span></a>
       </div>
       <div>
         <img class="hero-dashboard" src="../assets/android-auto-phone-dashboard.png" alt="QuickDrive Launcher sullo schermo Android Auto di un’auto" width="1752" height="897">
@@ -195,18 +223,17 @@
   </header>
   <main id="content">
     <section class="section wrap">
-      <div class="intro"><h2>Vantaggi</h2></div>
+      <div class="intro"><h2>Preferiti che ritrovi davvero</h2></div>
       <ul class="points">
-        <li><p>Separa le destinazioni personali, di lavoro e di viaggio con i profili.</p></li>
-        <li><p>Personalizza nomi e icone, riordina le destinazioni e scegli tra riquadri grandi, medi o una lista.</p></li>
-        <li><p>In Impostazioni → Schermo, scegli il tema Automatico, Chiaro o Scuro sul telefono. Il tema vale per tutti i profili. Android Auto segue il tema dell’auto e ha un’impostazione separata per le dimensioni delle destinazioni.</p></li>
-        <li><p>Condividi una destinazione con un’altra app o copiala in un altro profilo. Importa un luogo o un link da una mappa condividendolo con QuickDrive Launcher da un’altra app, poi salvalo nel profilo che preferisci.</p></li>
-        <li><p>Sul telefono, apri Impostazioni → Dati per esportare un backup .qdl con password facoltativa o ripristinare un backup .qdl, .qdlbackup o .json. L’importazione sostituisce i dati esistenti.</p></li>
+        <li><h3>Riunisci le destinazioni</h3><p>Vita privata, lavoro, vacanze. Raggruppa i luoghi in profili e assegna a ogni destinazione un’icona riconoscibile.</p></li>
+        <li><h3>Ordina con un gesto</h3><p>Sul telefono, tieni premuto e trascina destinazioni o profili per mettere al primo posto quelli più utili.</p></li>
+        <li><h3>Importa e condividi</h3><p>Ricevi un luogo o link da una mappa tramite la condivisione di un’altra app. Salvalo in un profilo e condividi la destinazione quando serve.</p></li>
+        <li><h3>Mantieni il tuo navigatore</h3><p>Tocca una destinazione per inviare l’indirizzo a un’app compatibile, come Waze o Google Maps. Il navigatore gestisce il percorso.</p></li>
       </ul>
     </section>
     <section class="section wash" id="phone">
       <div class="wrap phone-section">
-        <div class="intro"><h2>Sul tuo telefono</h2></div>
+        <div class="intro"><h2>Sul tuo telefono</h2><p>Aggiungi, organizza e modifica destinazioni. Trascina per riordinare, copia tra profili e condividi. Scegli riquadri o elenco e il tema Automatico, Chiaro o Scuro per tutti i profili.</p></div>
         <div class="gallery">
           <figure><button class="shot phone" type="button" aria-label="Ingrandisci. In viaggio" data-zoom><img src="phone-01-drive.png" alt="In viaggio" width="1080" height="2340" loading="lazy"></button><figcaption><strong>In viaggio</strong>Riconosci una destinazione dalla sua icona e apri l’indirizzo nel navigatore.</figcaption></figure>
           <figure><button class="shot phone" type="button" aria-label="Ingrandisci. Destinazioni" data-zoom><img src="phone-02-manage.png" alt="Destinazioni" width="1080" height="2340" loading="lazy"></button><figcaption><strong>Destinazioni</strong>Controlla, modifica, copia o condividi le destinazioni del profilo.</figcaption></figure>
@@ -215,12 +242,14 @@
     </section>
     <section class="section dark" id="car">
       <div class="wrap car-section">
-        <div class="intro"><h2>Con Android Auto</h2><p>Apri i profili sul display dell’auto e seleziona una destinazione per inviarne l’indirizzo a un navigatore compatibile. Prepara gli indirizzi e modifica i profili a veicolo fermo.</p></div>
+        <div class="intro"><h2>Con Android Auto</h2><p>Usa gli stessi profili e destinazioni in Android Auto. La maggior parte dei comandi di gestione è disponibile anche sul display dell’auto, tra cui aggiunta, modifica, copia, eliminazione e riordino con i controlli dell’interfaccia. Prepara gli indirizzi e fai le modifiche a veicolo fermo. Importazione, condivisione e backup si gestiscono sul telefono.</p></div>
         <figure><button class="shot car" type="button" aria-label="Ingrandisci. Con Android Auto" data-zoom><img src="../en-US/android-auto-01-drive.jpg" alt="Con Android Auto" width="802" height="512" loading="lazy"></button><figcaption>Schermata reale di una versione precedente, in inglese. Schermata attuale da fornire.</figcaption></figure>
       </div>
     </section>
     <section class="section wrap">
-      <div class="intro"><h2>Dal telefono all’auto</h2><p>Salva gli indirizzi sul telefono. Collegalo ad Android Auto per ritrovare gli stessi profili e destinazioni.</p></div>
+      <div class="intro"><h2>Dalla scuola al prossimo appuntamento</h2></div>
+      <ul class="steps"><li><h3>Al mattino, verso la scuola</h3><p>Apri il profilo personale e tocca la scuola. Trova il collegamento senza cercare tra tutti i preferiti.</p></li><li><h3>Al lavoro, tra due appuntamenti</h3><p>Importa nel profilo di lavoro un indirizzo ricevuto in un messaggio. Lo ritrovi sul telefono e in Android Auto.</p></li><li><h3>Nel weekend, una nuova meta</h3><p>Raggruppa i luoghi in un profilo di viaggio e porta in cima le prossime tappe. Condividi una destinazione con gli amici dal telefono.</p></li></ul>
+      <div class="creator-note"><h3>Perché QuickDrive Launcher?</h3><p>Un obiettivo semplice. Riunire gli indirizzi, organizzarli con chiarezza e ritrovarli al momento di partire. Un’app per tutti i giorni, con i tuoi profili sul telefono e Android Auto.</p></div>
     </section>
     <div class="section wash" id="info">
       <div class="wrap practical">
@@ -233,6 +262,9 @@
         </section>
         <section>
           <h2>Domande frequenti</h2>
+          <details><summary>È gratis? Serve un account?</summary><p>QuickDrive Launcher è gratis e non richiede un account nell’app. Il link Google Play permette attualmente di partecipare al programma di test.</p></details>
+          <details><summary>Funziona senza Internet?</summary><p>Profili e destinazioni sono salvati sul telefono e possono essere consultati e organizzati localmente. Importazione di link, analisi dell’uso e navigazione possono richiedere una connessione.</p></details>
+          <details><summary>Quali dati vengono raccolti?</summary><p>Profili e indirizzi restano sul telefono. Quando navighi o condividi, l’indirizzo viene inviato all’app scelta. Firebase Analytics misura l’uso senza nomi o indirizzi negli eventi di navigazione. Consulta l’informativa sulla privacy.</p></details>
           <details><summary>Posso usarla senza Android Auto?</summary><p>Sì, i collegamenti funzionano anche sul telefono con un navigatore compatibile.</p></details>
           <details><summary>Devo cambiare app di navigazione?</summary><p>Puoi continuare a usare la tua app di navigazione se accetta gli indirizzi inviati da Android o Android Auto.</p></details>
           <details><summary>Come trasferisco gli indirizzi su un nuovo telefono?</summary><p>Esporta e importa un backup .qdl. L’importazione sostituisce i dati esistenti.</p></details>
@@ -241,7 +273,7 @@
       </div>
     </div>
     <section class="section dark">
-      <div class="wrap last"><p>Prova le scorciatoie nei tuoi tragitti abituali e inviaci i tuoi commenti per aiutarci a migliorare l’app.</p><a class="button primary" href="https://play.google.com/apps/testing/fr.quickdrivelauncher.app"><img src="https://www.gstatic.com/android/market_images/web/play_prism_hlock_2x.png" alt="Google Play" class="play-logo"> Partecipa al test su Google Play</a></div>
+      <div class="wrap last"><div><h2>I tuoi tragitti possono migliorare l’app</h2><p>Prova la beta con le tue destinazioni abituali e raccontaci cosa ti semplifica la vita e cosa possiamo migliorare.</p></div><a class="button primary" href="https://play.google.com/apps/testing/fr.quickdrivelauncher.app"><img src="https://www.gstatic.com/android/market_images/web/play_prism_hlock_2x.png" alt="Google Play" class="play-logo"> <span>Partecipa alla beta</span></a></div>
     </section>
   </main>
   <footer class="dark">

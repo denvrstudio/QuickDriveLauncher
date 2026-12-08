@@ -16,11 +16,26 @@ Experimenta gratuitamente o QuickDrive Launcher no teu telemóvel Android e com 
 
 ## Vantagens
 
-- Separa os destinos pessoais, profissionais e de viagem por perfis.
-- Personaliza os nomes e os ícones, reordena os destinos e escolhe entre mosaicos grandes, médios ou uma lista.
-- Em Definições → Ecrã, escolhe o tema Automático, Claro ou Escuro no telemóvel. O tema aplica-se a todos os perfis. O Android Auto segue o tema do carro e tem uma definição própria para o tamanho dos destinos.
-- Partilha um destino com outra aplicação ou copia-o para outro perfil. Importa um local ou uma ligação de mapa partilhando-o com o QuickDrive Launcher a partir de outra aplicação, depois guarda-o no perfil que escolheres.
-- No telemóvel, abre Definições → Dados para exportar uma cópia .qdl com palavra-passe opcional ou restaurar uma cópia .qdl, .qdlbackup ou .json. A importação substitui os dados existentes.
+Cansado de procurar um favorito no Waze ou Google Maps? O QuickDrive Launcher reúne os teus locais em perfis fáceis de encontrar. Organiza-os à tua maneira e abre a morada no GPS, no telemóvel ou no Android Auto.
+
+- **Agrupa os teus destinos** — Separa os locais pessoais, profissionais e de férias por perfis e associa um ícone a cada destino.
+- **Ordena com um gesto** — No telemóvel, mantém premido e arrasta destinos ou perfis para colocar os mais úteis no início.
+- **Importa e volta a partilhar** — Recebe um local ou uma ligação de mapa através da partilha de outra aplicação, guarda-o num perfil e partilha o destino quando precisares.
+- **Mantém o teu GPS habitual** — Toca num destino para enviar a morada a uma aplicação compatível, como o Waze ou Google Maps.
+
+A maioria dos comandos de gestão também está disponível no Android Auto, incluindo adicionar, editar, copiar, eliminar e ordenar com os controlos da interface. Prepara as moradas e faz as alterações com o carro parado. A importação, a partilha e as cópias de segurança fazem-se no telemóvel.
+
+## Da escola ao próximo compromisso
+
+- **De manhã, a caminho da escola** — Abre o perfil pessoal e toca na escola para encontrar o atalho sem percorrer todos os favoritos.
+- **No trabalho, entre reuniões** — Importa uma morada recebida por mensagem para o perfil profissional e encontra-a depois no telemóvel e no Android Auto.
+- **Ao fim de semana, outro destino** — Agrupa os locais num perfil de viagem, coloca as próximas paragens no início e partilha um destino com amigos a partir do telemóvel.
+
+## Porquê o QuickDrive Launcher?
+
+Um objetivo simples. Reunir as moradas, organizá-las com clareza e encontrá-las na hora de sair. Uma aplicação para o dia a dia, com os teus perfis no telemóvel e no Android Auto.
+
+A aplicação é gratuita, sem conta na aplicação e traduzida em seis línguas. O link Google Play permite atualmente aderir ao programa de testes. Os perfis e destinos podem ser consultados e organizados localmente. A importação de ligações, a análise de utilização e a navegação podem precisar de ligação à Internet.
 
 ## No teu telemóvel
 
