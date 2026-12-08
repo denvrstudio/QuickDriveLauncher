@@ -4,7 +4,7 @@
 
 <img src="../assets/app-icon-512.png" alt="QuickDrive Launcher" width="104">
 
-**All your everyday addresses in one place on Android and Android Auto.**
+**All your everyday destinations in one place on Android and Android Auto.**
 
 QuickDrive Launcher brings your daily destination shortcuts together. Save the school, the office, a client’s address, or your usual parking spot. When it’s time to go, tap the saved destination to open it in your navigation app from your phone or Android Auto.
 
@@ -23,7 +23,7 @@ Tired of hunting for a favorite in Waze or Google Maps? QuickDrive Launcher brin
 - **Import and share again** — Receive a place or map link through another app’s share menu. Save it to a profile and share the destination when needed.
 - **Keep your preferred navigation app** — Tap a destination to send its address to a compatible app such as Waze or Google Maps. Your navigation app handles the route.
 
-Use the same profiles and destinations in Android Auto. Most management commands are also available on the car display, including adding, editing, copying, deleting and reordering through the interface controls. Prepare addresses and make changes while parked. Importing, sharing and backups are handled on the phone.
+Use the same profiles and destinations in Android Auto. Most management commands are also available on the car display, including adding, editing, copying, deleting and reordering through the interface controls. Prepare destinations and make changes while parked. Importing, sharing and backups are handled on the phone.
 
 ## From the school run to your next appointment
 
@@ -33,7 +33,7 @@ Use the same profiles and destinations in Android Auto. Most management commands
 
 ## Why QuickDrive Launcher?
 
-A simple goal. Bring addresses together, organize them clearly and find them when it is time to leave. An app for everyday use, with your profiles on your phone and Android Auto.
+A simple goal. Bring destinations together, organize them clearly and find them when it is time to leave. An app for everyday use, with your profiles on your phone and Android Auto.
 
 **Is it free? Do I need an account?**
 
@@ -56,7 +56,7 @@ Profiles and addresses stay on your phone. An address is passed to your navigati
 
 ## With Android Auto
 
-Open your profiles on the car display and choose a destination to send its address to a compatible navigation app. Prepare addresses and edit profiles while parked.
+Open your profiles on the car display and choose a destination to send its address to a compatible navigation app. Prepare destinations and edit profiles while parked.
 
 <a href="../en-US/android-auto-01-drive.jpg"><img src="../en-US/android-auto-01-drive.jpg" alt="With Android Auto" width="730"></a>
 
@@ -64,7 +64,7 @@ Open your profiles on the car display and choose a destination to send its addre
 
 ## From phone to car
 
-Save addresses on your phone. Connect it to Android Auto to see the same profiles and destinations.
+Save destinations on your phone. Connect it to Android Auto to see the same profiles and destinations.
 
 ## Practical information
 
@@ -72,7 +72,7 @@ Requires Android 8 or later on your phone. Android Auto requires a compatible ph
 
 Free to use, with no app account required. Available in English, French, Spanish, Italian, Portuguese, and German.
 
-Profiles and addresses are stored on your phone. Firebase Analytics measures app usage. Navigation events exclude destination names and addresses. [Privacy policy](https://denvrstudio.github.io/QuickDriveLauncher/)
+Profiles and addresses are stored on your phone. Firebase Analytics measures app usage. Navigation events exclude destination names and addresses. [Privacy policy](../privacy_policy.html?lang=en)
 
 ## FAQ
 
@@ -82,7 +82,7 @@ Yes. Shortcuts also work on your phone with a compatible navigation app.
 **Do I need to switch navigation apps?**  
 You can keep your current navigation app if it accepts addresses sent by Android or Android Auto.
 
-**How do I move my addresses to a new phone?**  
+**How do I move my destinations to a new phone?**
 Export and import a .qdl backup. Importing replaces the existing app data.
 
 **Which languages are available?**  

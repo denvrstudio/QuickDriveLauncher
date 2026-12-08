@@ -4,7 +4,7 @@
 
 <img src="../assets/app-icon-512.png" alt="QuickDrive Launcher" width="104">
 
-**I tuoi indirizzi di ogni giorno in un solo posto, su Android e Android Auto.**
+**Le tue destinazioni di ogni giorno in un solo posto, su Android e Android Auto.**
 
 QuickDrive Launcher riunisce i collegamenti alle destinazioni di tutti i giorni. Salva la scuola, l’ufficio, l’indirizzo di un cliente o il tuo parcheggio abituale. Quando è ora di partire, tocca la destinazione salvata per aprirla nel navigatore dal telefono o da Android Auto.
 
@@ -23,7 +23,7 @@ Stanco di cercare un preferito in Waze o Google Maps? QuickDrive Launcher riunis
 - **Importa e condividi** — Ricevi un luogo o link da una mappa tramite la condivisione di un’altra app. Salvalo in un profilo e condividi la destinazione quando serve.
 - **Mantieni il tuo navigatore** — Tocca una destinazione per inviare l’indirizzo a un’app compatibile, come Waze o Google Maps. Il navigatore gestisce il percorso.
 
-Usa gli stessi profili e destinazioni in Android Auto. La maggior parte dei comandi di gestione è disponibile anche sul display dell’auto, tra cui aggiunta, modifica, copia, eliminazione e riordino con i controlli dell’interfaccia. Prepara gli indirizzi e fai le modifiche a veicolo fermo. Importazione, condivisione e backup si gestiscono sul telefono.
+Usa gli stessi profili e destinazioni in Android Auto. La maggior parte dei comandi di gestione è disponibile anche sul display dell’auto, tra cui aggiunta, modifica, copia, eliminazione e riordino con i controlli dell’interfaccia. Prepara le destinazioni e fai le modifiche a veicolo fermo. Importazione, condivisione e backup si gestiscono sul telefono.
 
 ## Dalla scuola al prossimo appuntamento
 
@@ -33,7 +33,7 @@ Usa gli stessi profili e destinazioni in Android Auto. La maggior parte dei coma
 
 ## Perché QuickDrive Launcher?
 
-Un obiettivo semplice. Riunire gli indirizzi, organizzarli con chiarezza e ritrovarli al momento di partire. Un’app per tutti i giorni, con i tuoi profili sul telefono e Android Auto.
+Un obiettivo semplice. Riunire le destinazioni, organizzarle con chiarezza e ritrovarle al momento di partire. Un’app per tutti i giorni, con i tuoi profili sul telefono e Android Auto.
 
 **È gratis? Serve un account?**
 
@@ -56,7 +56,7 @@ Profili e indirizzi restano sul telefono. Quando navighi o condividi, l’indiri
 
 ## Con Android Auto
 
-Apri i profili sul display dell’auto e seleziona una destinazione per inviarne l’indirizzo a un navigatore compatibile. Prepara gli indirizzi e modifica i profili a veicolo fermo.
+Apri i profili sul display dell’auto e seleziona una destinazione per inviarne l’indirizzo a un navigatore compatibile. Prepara le destinazioni e modifica i profili a veicolo fermo.
 
 <a href="../en-US/android-auto-01-drive.jpg"><img src="../en-US/android-auto-01-drive.jpg" alt="Con Android Auto" width="730"></a>
 
@@ -64,7 +64,7 @@ Apri i profili sul display dell’auto e seleziona una destinazione per inviarne
 
 ## Dal telefono all’auto
 
-Salva gli indirizzi sul telefono. Collegalo ad Android Auto per ritrovare gli stessi profili e destinazioni.
+Salva le destinazioni sul telefono. Collegalo ad Android Auto per ritrovare gli stessi profili e destinazioni.
 
 ## Informazioni pratiche
 
@@ -72,7 +72,7 @@ Android 8 o successivo sul telefono. Android Auto richiede telefono e auto o aut
 
 Gratis, senza creare un account. Disponibile in italiano, inglese, francese, spagnolo, portoghese e tedesco.
 
-I profili e gli indirizzi sono salvati sul telefono. Firebase Analytics misura l’uso dell’app. L’evento di navigazione non contiene i nomi o gli indirizzi delle destinazioni. [Informativa sulla privacy](https://denvrstudio.github.io/QuickDriveLauncher/)
+I profili e gli indirizzi sono salvati sul telefono. Firebase Analytics misura l’uso dell’app. L’evento di navigazione non contiene i nomi o gli indirizzi delle destinazioni. [Informativa sulla privacy](../privacy_policy.html?lang=it)
 
 ## Domande frequenti
 
@@ -82,7 +82,7 @@ Sì, i collegamenti funzionano anche sul telefono con un navigatore compatibile.
 **Devo cambiare app di navigazione?**  
 Puoi continuare a usare la tua app di navigazione se accetta gli indirizzi inviati da Android o Android Auto.
 
-**Come trasferisco gli indirizzi su un nuovo telefono?**  
+**Come trasferisco le destinazioni su un nuovo telefono?**
 Esporta e importa un backup .qdl. L’importazione sostituisce i dati esistenti.
 
 **Quali lingue sono disponibili?**  

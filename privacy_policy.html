@@ -1,58 +1,325 @@
 <!doctype html>
 <html lang="en">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Privacy Policy | QuickDrive Launcher</title>
-  <style>
-    * { box-sizing: border-box; }
-    body { margin: 0; background: #f9fbfe; color: #14213b; font: 1rem/1.65 system-ui, sans-serif; }
-    main { max-width: 46rem; margin-inline: auto; padding: clamp(1.25rem, 5vw, 4rem); }
-    h1, h2, h3 { line-height: 1.2; }
-    h1 { margin-top: 0; font-size: clamp(1.75rem, 5vw, 2.5rem); }
-    h2 { padding-bottom: .75rem; border-bottom: 1px solid #d7e1ef; }
-    h3 { margin-top: 2rem; }
-    a { color: #1d46a8; text-underline-offset: .15em; overflow-wrap: anywhere; }
-    a:focus-visible { outline: 3px solid #1d46a8; outline-offset: 3px; }
-    code { overflow-wrap: anywhere; }
-  </style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Privacy Policy | QuickDrive Launcher</title>
+<link rel="icon" type="image/svg+xml" href="assets/app-icon.svg">
+<style>
+    :root {
+      color-scheme: light;
+      --ink: #14213b;
+      --muted: #435471;
+      --brand: #1d46a8;
+      --line: #d7e1ef;
+      --wash: #eff4fc;
+      --night: #101b31;
+      --pale: #d0def5;
+      --mint: #bcf7da;
+      --max: 76rem;
+      font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+      color: var(--ink);
+      background: #f9fbfe;
+      line-height: 1.6;
+    }
+    *, *::before, *::after { box-sizing: border-box; }
+    html { scroll-padding-top: 1rem; }
+    body { margin: 0; }
+    img { display: block; max-width: 100%; }
+    button, summary { cursor: pointer; }
+    button { font: inherit; }
+    a { color: var(--brand); text-underline-offset: .21em; }
+    :focus-visible { outline: 3px solid #2e70e7; outline-offset: 4px; }
+    .dark :focus-visible { outline-color: #9cebc1; }
+    h1, h2, h3, p, figure, dl, dd { margin: 0; }
+    h1, h2, h3 { line-height: 1.1; letter-spacing: -.035em; }
+    h1 { font-size: clamp(2.7rem, 5.2vw, 5.1rem); max-width: 13ch; }
+    h2 { font-size: clamp(2rem, 3.8vw, 3.45rem); }
+    h3 { font-size: 1.25rem; }
+    p + p { margin-top: .9rem; }
+    .wrap { width: min(var(--max), calc(100% - 3rem)); margin-inline: auto; }
+    .skip { position: absolute; z-index: 3; left: 1rem; top: .8rem; transform: translateY(-180%); background: white; padding: .6rem 1rem; border-radius: .5rem; }
+    .skip:focus { transform: none; }
+    .dark { background: var(--night); color: #f5f8ff; }
+    .dark p, .dark figcaption { color: var(--pale); }
+    .dark a:not(.button) { color: inherit; }
+    .bar { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: .55rem 1.5rem; padding-block: 1.05rem; border-bottom: 1px solid #344562; }
+    .brand { display: inline-flex; gap: .7rem; align-items: center; font-weight: 750; text-decoration: none; }
+    .brand-icon { width: 2.45rem; height: auto; flex: none; }
+    .bar nav { display: flex; flex-wrap: wrap; gap: .2rem 1rem; font-size: .92rem; }
+    .bar nav a { display: flex; align-items: center; min-height: 2.75rem; text-decoration: none; }
+    .bar nav a:hover { text-decoration: underline; }
+    .hero { display: grid; grid-template-columns: minmax(0, .88fr) minmax(0, 1.12fr); align-items: center; gap: clamp(1.7rem, 4vw, 4.5rem); padding-block: clamp(2.7rem, 7vw, 6.5rem); }
+    .product-mark { display: flex; align-items: center; gap: .8rem; margin-bottom: 1.35rem; color: #f5f8ff; font-weight: 700; }
+    .product-mark .brand-icon { width: 4rem; }
+    .hero p { margin-top: 1.25rem; max-width: 39ch; font-size: clamp(1rem, 1.6vw, 1.2rem); }
+    .actions { display: flex; flex-wrap: wrap; align-items: center; gap: .75rem 1.1rem; margin-top: 1.65rem; }
+    .button { display: inline-flex; align-items: center; justify-content: center; gap: .55rem; min-height: 3rem; padding: .65rem 1rem; border-radius: .65rem; text-decoration: none; font-weight: 750; }
+    .button svg { width: 1.2rem; height: 1.2rem; flex: none; }
+    .primary { color: #0c2a22; background: var(--mint); }
+    .primary:hover { background: #9deec4; }
+    .hero .availability, .availability { font-size: .875rem; margin-top: .75rem; }
+    .showcase { min-width: 0; display: grid; grid-template-columns: minmax(0, .37fr) minmax(0, 1fr); align-items: center; gap: clamp(.55rem, 2.3vw, 1.75rem); }
+    .hero-dashboard { display: block; width: 100%; height: auto; border-radius: 1.25rem; margin-bottom: 1.25rem; }
+    .showcase figure { min-width: 0; }
+    .showcase figcaption { font-size: .875rem; text-align: center; margin-top: .7rem; }
+    .shot { display: block; position: relative; width: 100%; padding: 0; color: white; background: #131b2b; border: 0; box-shadow: 0 .7rem 1.5rem #09142635; }
+    .shot img { width: 100%; height: auto; border-radius: .65rem; }
+    .shot.phone { border: .32rem solid #344258; border-radius: 1rem; }
+    .shot.car { border: .42rem solid #344258; border-radius: 1rem; }
+    .shot:hover { border-color: #7084a4; }
+    .zoom { display: grid; place-items: center; width: 1.8rem; height: 1.8rem; margin: .25rem .25rem 0 auto; border-radius: 50%; color: #162645; background: #f2f6ff; pointer-events: none; }
+    .zoom svg { width: 1.1rem; height: 1.1rem; }
+    .section { padding-block: clamp(1.75rem, 3.5vw, 3rem); }
+    .intro { max-width: 48rem; margin-bottom: clamp(1rem, 2vw, 1.5rem); }
+    .intro p { color: var(--muted); font-size: 1.08rem; margin-top: .85rem; max-width: 57ch; }
+    .points { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 1.5rem; }
+    .points li { border-top: 2px solid #b2c7ee; padding-top: 1.25rem; }
+    .points svg { width: 2.25rem; height: 2.25rem; display: block; padding: .39rem; color: var(--brand); background: #e6eefb; border-radius: .6rem; margin-bottom: .85rem; }
+    .points p { color: var(--muted); margin-top: .5rem; }
+    .wash { background: var(--wash); }
+    .phone-section { display: grid; grid-template-columns: minmax(0, .7fr) minmax(0, 1fr); align-items: start; gap: clamp(1.25rem, 3vw, 2.5rem); }
+    .phone-section .intro { margin-bottom: 0; }
+    .gallery { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: clamp(.85rem, 2vw, 1.5rem); }
+    .gallery figure { min-width: 0; }
+    .gallery .shot { max-width: 12rem; margin-inline: auto; }
+    figcaption { margin-top: 1rem; color: var(--muted); }
+    figcaption strong { display: block; color: var(--ink); margin-bottom: .16rem; }
+    .car-section { display: grid; grid-template-columns: minmax(0, .63fr) minmax(0, 1fr); align-items: center; gap: clamp(1.25rem, 3vw, 2.5rem); }
+    .car-section .intro { margin-bottom: 0; }
+    .car-section .intro p { color: var(--pale); }
+    .car-section .shot { max-width: 50.125rem; }
+    .car-section figcaption { font-size: .9rem; }
+    .car-note { display: block; margin-top: .35rem; }
+    .steps { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); list-style: none; margin: 0; padding: 0; gap: 1.35rem; }
+    .steps li { border-left: 3px solid #a9bfeb; padding: .15rem 0 .15rem 1rem; }
+    .steps p { margin-top: .5rem; color: var(--muted); }
+    .practical { display: grid; grid-template-columns: minmax(0, .9fr) minmax(0, 1.1fr); gap: clamp(1.5rem, 3vw, 2.5rem); }
+    .practical h2 { font-size: clamp(1.85rem, 3.3vw, 2.6rem); margin-bottom: 1.3rem; }
+    .facts > div, details { padding-block: .85rem; border-top: 1px solid #bbcbe2; }
+    dt, summary { font-weight: 750; }
+    dd, details p { color: var(--muted); margin-top: .35rem; }
+    summary { min-height: 2rem; }
+    details[open] summary { margin-bottom: .35rem; }
+    .last { display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 1.4rem; }
+    .last h2 { font-size: clamp(2rem, 4vw, 3rem); max-width: 23ch; }
+    .last p { margin-top: .7rem; }
+    .last .availability { max-width: 29ch; }
+    footer { border-top: 1px solid #344562; padding-block: 1.15rem; }
+    .foot { display: flex; align-items: center; flex-wrap: wrap; gap: .65rem 1.4rem; color: var(--pale); font-size: .9rem; }
+    dialog { width: min(94vw, 60rem); max-width: none; max-height: 95dvh; padding: .9rem; border: 1px solid #536682; border-radius: 1rem; background: var(--night); color: #f5f8ff; }
+    dialog::backdrop { background: #071024cf; }
+    dialog .viewer-bar { display: flex; align-items: center; justify-content: space-between; gap: .7rem; margin-bottom: .75rem; }
+    dialog .viewer-bar p { font-weight: 700; }
+    dialog button { min-height: 2.75rem; padding: .4rem .8rem; border: 1px solid #91a5ca; border-radius: .45rem; color: #f5f8ff; background: #23395f; }
+    dialog img { width: auto; height: auto; max-width: 100%; max-height: calc(95dvh - 5.1rem); margin-inline: auto; object-fit: contain; }
+    body:has(dialog[open]) { overflow: hidden; }
+    @media (max-width: 56rem) {
+      .hero, .phone-section, .car-section, .practical { grid-template-columns: minmax(0, 1fr); }
+      .hero h1 { max-width: 17ch; }
+      .hero p { max-width: 51ch; }
+      .showcase { max-width: 42rem; width: 100%; margin-inline: auto; }
+      .gallery { max-width: 41rem; }
+      .car-section figure { width: min(100%, 46rem); }
+      .points { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    }
+    @media (max-width: 36rem) {
+      .wrap { width: calc(100% - 2rem); }
+      .bar { padding-block: .8rem; }
+      .bar nav { width: 100%; }
+      .hero { gap: 1.8rem; }
+      .product-mark .brand-icon { width: 3.2rem; }
+      .showcase .shot { border-width: .24rem; border-radius: .65rem; }
+      .showcase .shot img { border-radius: .38rem; }
+      .gallery, .steps { grid-template-columns: minmax(0, 1fr); }
+      .gallery { gap: 1.75rem; }
+      .gallery figcaption { max-width: 28rem; margin-inline: auto; }
+      .points { gap: 1.25rem; }
+      .points h3 { font-size: 1.1rem; }
+    }
+    /* Consistent sizing across translations and screen widths. */
+    h1 { font-size: clamp(2.1rem, 4.4vw, 4rem); max-width: 18ch; overflow-wrap: anywhere; }
+    h2, .practical h2, .last h2 { font-size: clamp(1.5rem, 2.5vw, 2.1rem); line-height: 1.15; }
+    h3, .points h3 { font-size: clamp(1.1rem, 1.3vw, 1.25rem); line-height: 1.25; }
+    .hero p, .intro p { font-size: clamp(1rem, 1.1vw, 1.125rem); line-height: 1.6; max-width: 60ch; }
+    .hero > div, .phone-section > *, .car-section > *, .practical > * { min-width: 0; }
+    .hero-dashboard { width: 100%; height: auto; margin: 0; border-radius: clamp(.75rem, 2vw, 1.25rem); }
+    .gallery .shot { width: min(100%, 12rem); }
+    .gallery figcaption { max-width: 25rem; margin-inline: auto; font-size: .95rem; line-height: 1.5; }
+    .car-section figure, .car-section .shot { width: 100%; max-width: 36rem; margin-inline: auto; }
+    .bar nav a, .button { min-height: 2.75rem; }
+    @media (max-width: 36rem) {
+      .hero h1 { max-width: none; }
+      .hero-dashboard { width: 100%; }
+      .points { grid-template-columns: 1fr; }
+      .gallery { justify-items: center; }
+      .gallery figure { width: 100%; }
+      .actions .button { width: 100%; }
+    }
+    .play-logo { display: block; width: 7rem; height: auto; max-width: 100%; }
+    .button.primary { flex-wrap: wrap; }
+    .beta-badge { display: inline-block; padding: .3rem .85rem; margin-bottom: .65rem; border: 1px solid #708ab9; border-radius: 2rem; color: var(--mint); font-weight: 700; font-size: .9rem; }
+    .hero { grid-template-columns: minmax(0, .9fr) minmax(0, 1.3fr); gap: clamp(1.25rem, 3vw, 2.5rem); padding-block: clamp(1.5rem, 3vw, 2.5rem); }
+    .hero > div:first-child { width: 100%; text-align: left; }
+    .hero .actions { justify-content: flex-start; margin-top: 1rem; }
+    .hero h1 { font-size: clamp(1.9rem, 3vw, 2.65rem); max-width: 27ch; }
+    .hero p { margin-top: .75rem; max-width: 65ch; font-size: 1rem; line-height: 1.5; }
+    .hero .availability { font-size: .875rem; }
+    .hero .beta-pitch { color: #f5f8ff; font-weight: 600; }
+    .hero-dashboard { width: 100%; }
+    .hero .download-qr { margin-top: 1rem; text-align: left; }
+    .hero .download-qr img { width: 5rem; height: 5rem; }
+    .last > div:first-child { max-width: 45rem; }
+    @media (max-width: 36rem) { .hero .product-mark { margin-bottom: 1rem; } .hero h1 { max-width: none; } }
+    .download-qr { display: flex; align-items: center; gap: 1rem; margin-top: 1.5rem; max-width: 24rem; font-size: .9rem; }
+    .download-qr img { width: 7rem; height: 7rem; border-radius: .5rem; flex: none; }
+    .creator-note { max-width: 65ch; margin-top: 1.25rem; padding-top: 1rem; border-top: 1px solid var(--line); }
+    .creator-note p { color: var(--muted); margin-top: .5rem; }
+    @media (max-width: 56rem) {
+      .hero { grid-template-columns: minmax(0, 1fr); gap: 1.25rem; }
+      .hero > div:last-child { width: min(100%, 42rem); margin-inline: auto; }
+      .download-qr { display: none; }
+    }
+    @media (max-width: 36rem) {
+      .gallery .shot { width: min(100%, 11rem); }
+      .gallery { gap: 1.25rem; }
+    }
+    .bar .language-switch { width: auto; gap: .15rem; }
+    .language-switch a { justify-content: center; min-width: 2.75rem; border: 1px solid transparent; border-radius: .4rem; }
+    .language-switch svg { display: block; overflow: hidden; border-radius: 2px; box-shadow: 0 0 0 1px #ffffff40; }
+    .language-switch a:hover { background: #ffffff12; }
+    .language-switch a[aria-current="page"] { border-color: var(--mint); background: #ffffff12; }
+
+[hidden] { display: none !important; }
+.policy { max-width: 52rem; padding-block: clamp(1.5rem, 3vw, 2.5rem); }
+.policy h1 { max-width: none; font-size: clamp(1.9rem, 4vw, 2.65rem); }
+.policy h2 { font-size: clamp(1.2rem, 2.5vw, 1.5rem); margin-bottom: .65rem; }
+.policy section { margin-top: 1.75rem; }
+.policy p { line-height: 1.65; }
+.policy .subtitle { color: var(--muted); margin-top: .5rem; }
+.policy a { overflow-wrap: anywhere; }
+.policy code { overflow-wrap: anywhere; }
+</style>
 </head>
 <body>
-  <main>
-    <p><a href="index.html">QuickDrive Launcher home</a></p>
-    <h1>QuickDrive Launcher for Android</h1>
-
-    <h2>Privacy Policy</h2>
-
-    <h3>Publisher and contact</h3>
-
-    <p>QuickDrive Launcher is published by <strong>DenvrStudio</strong>. For privacy questions or requests concerning your personal data, contact us at <a href="mailto:denvrstudio@gmail.com">denvrstudio@gmail.com</a>.</p>
-
-    <h3>Profiles and destinations</h3>
-
-    <p>QuickDrive Launcher does not require an account. Your profiles, destination names and addresses, and related settings are stored on your device so you can organize and access your destinations on your phone and in Android Auto.</p>
-
-    <p>These data remain on your device until they are deleted. You can edit or delete profiles and destinations in the app, or clear all local app data in Android settings. Exported backups are stored separately and must be deleted from the location you saved them to.</p>
-
-    <h3>Navigation, sharing, and backups</h3>
-
-    <p>When you open a destination in your navigation app, QuickDrive Launcher passes the destination’s address to that app. The navigation app handles the address under its own privacy policy.</p>
-
-    <p>When you share a destination, QuickDrive Launcher passes its name and, if available, its address to the app you select in the Android share menu.</p>
-
-    <p>You can export your profiles, destinations, and settings as a <code>.qdl</code> backup file. Password protection is optional. A password-protected backup is encrypted. Anyone with access to an unprotected backup can read its contents. If you save a backup to a cloud storage service or share it, the service or recipient receives a copy of the file.</p>
-
-    <h3>Usage analytics with Firebase</h3>
-
-    <p>DenvrStudio uses <strong>Google Analytics for Firebase</strong> to understand how QuickDrive Launcher is used. The SDK sends Google an app installation identifier, usage events such as app opens and sessions, and approximate location derived from the IP address. These data are encrypted in transit. QuickDrive Launcher disables collection of the Android advertising ID. <a href="https://support.google.com/analytics/answer/11582702?hl=en">Google Analytics for Firebase data collection</a></p>
-
-    <p>QuickDrive Launcher records whether it is opened on the phone or Android Auto, the destination layout used (large tiles, medium tiles, or list), successful destination creation through the editor, and navigation requests and failures. Navigation failures contain only a predefined technical category, such as a missing address or an unavailable navigation app. An accepted navigation request does not confirm that guidance started. These events do not include profile names, destination names, addresses, destination identifiers, or raw error messages.</p>
-
-    <h3>Data retention and privacy requests</h3>
-
-    <p>Google Analytics is configured to retain <strong>event data for 2 months</strong> and <strong>user data for 14 months</strong>. New activity resets the retention period for the relevant user data. These settings apply to detailed data. Standard aggregated reports follow Google Analytics’ retention rules. <a href="https://support.google.com/analytics/answer/7667196?hl=en">Google Analytics data retention</a></p>
-
-    <p>To request access to, correction of, or deletion of your personal data, use the contact details above. Clearing the app’s data removes the information stored on your device. For requests concerning data already sent to Google Analytics, contact DenvrStudio.</p>
-  </main>
+<a class="skip" href="#content" id="skip">Skip to content</a>
+<header class="dark">
+<div class="wrap bar">
+<a class="brand home-link" href="en-US/index.html"><img class="brand-icon" src="assets/app-icon.svg" alt="" width="512" height="512">QuickDrive Launcher</a>
+<nav aria-label="Navigation"><a class="home-link home-label" href="en-US/index.html">Home</a></nav>
+<nav class="language-switch" aria-label="Languages">
+        <a href="privacy_policy.html?lang=fr" lang="fr" hreflang="fr-FR" title="Français" aria-label="Français"><svg viewBox="0 0 30 20" width="24" height="16" aria-hidden="true" focusable="false"><path fill="#fff" d="M0 0h30v20H0z"/><path fill="#002654" d="M0 0h10v20H0z"/><path fill="#ED2939" d="M20 0h10v20H20z"/></svg></a>
+        <a href="privacy_policy.html?lang=en" lang="en" hreflang="en-US" title="English" aria-label="English"><svg viewBox="0 0 30 20" width="24" height="16" aria-hidden="true" focusable="false"><path fill="#012169" d="M0 0h30v20H0z"/><path stroke="#fff" stroke-width="5" d="m0 0 30 20M30 0 0 20"/><path stroke="#C8102E" stroke-width="2" d="m0 0 30 20M30 0 0 20"/><path stroke="#fff" stroke-width="7" d="M15 0v20M0 10h30"/><path stroke="#C8102E" stroke-width="4" d="M15 0v20M0 10h30"/></svg></a>
+        <a href="privacy_policy.html?lang=it" lang="it" hreflang="it-IT" title="Italiano" aria-label="Italiano"><svg viewBox="0 0 30 20" width="24" height="16" aria-hidden="true" focusable="false"><path fill="#fff" d="M0 0h30v20H0z"/><path fill="#009246" d="M0 0h10v20H0z"/><path fill="#CE2B37" d="M20 0h10v20H20z"/></svg></a>
+        <a href="privacy_policy.html?lang=es" lang="es" hreflang="es-ES" title="Español" aria-label="Español"><svg viewBox="0 0 30 20" width="24" height="16" aria-hidden="true" focusable="false"><path fill="#AA151B" d="M0 0h30v20H0z"/><path fill="#F1BF00" d="M0 5h30v10H0z"/></svg></a>
+        <a href="privacy_policy.html?lang=de" lang="de" hreflang="de-DE" title="Deutsch" aria-label="Deutsch"><svg viewBox="0 0 30 20" width="24" height="16" aria-hidden="true" focusable="false"><path fill="#000" d="M0 0h30v20H0z"/><path fill="#D00" d="M0 6.667h30v6.666H0z"/><path fill="#FFCE00" d="M0 13.333h30V20H0z"/></svg></a>
+      <a href="privacy_policy.html?lang=pt" lang="pt" hreflang="pt-PT" title="Português" aria-label="Português"><svg viewBox="0 0 30 20" width="24" height="16" aria-hidden="true"><path fill="#f00" d="M0 0h30v20H0z"/><path fill="#006600" d="M0 0h12v20H0z"/><circle cx="12" cy="10" r="4" fill="#ffcc00"/><path fill="#fff" stroke="#c00" stroke-width="1.5" d="M10 7h4v4q-2 3-4 0z"/></svg></a></nav>
+</div>
+</header>
+<main id="content" class="wrap policy"><article id="privacy-en" lang="en">
+<h1>Privacy Policy</h1>
+<p class="subtitle">QuickDrive Launcher · Android &amp; Android Auto</p>
+<section><h2>Publisher and contact</h2><p>QuickDrive Launcher is published by <strong>DenvrStudio</strong>. For privacy questions or requests concerning your personal data, contact us at <a href="mailto:denvrstudio@gmail.com">denvrstudio@gmail.com</a>.</p></section>
+<section><h2>Profiles and destinations</h2><p>QuickDrive Launcher does not require an account. Your profiles, destination names and addresses, and related settings are stored on your device so you can organize and access your destinations on your phone and in Android Auto.</p>
+<p>These data remain on your device until they are deleted. You can edit or delete profiles and destinations in the app, or clear all local app data in Android settings. Exported backups are stored separately and must be deleted from the location you saved them to.</p></section>
+<section><h2>Navigation, sharing, and backups</h2><p>When you open a destination in your navigation app, QuickDrive Launcher passes the destination’s address to that app. The navigation app handles the address under its own privacy policy.</p>
+<p>When you share a destination, QuickDrive Launcher passes its name and, if available, its address to the app you select in the Android share menu.</p>
+<p>You can export your profiles, destinations, and settings as a <code>.qdl</code> backup file. Password protection is optional. A password-protected backup is encrypted. Anyone with access to an unprotected backup can read its contents. If you save a backup to a cloud storage service or share it, the service or recipient receives a copy of the file.</p></section>
+<section><h2>Usage analytics with Firebase</h2><p>DenvrStudio uses <strong>Google Analytics for Firebase</strong> to understand how QuickDrive Launcher is used. The SDK sends Google an app installation identifier, usage events such as app opens and sessions, and approximate location derived from the IP address. These data are encrypted in transit. QuickDrive Launcher disables collection of the Android advertising ID. <a href="https://support.google.com/analytics/answer/11582702?hl=en">Google Analytics for Firebase data collection</a></p>
+<p>QuickDrive Launcher records whether it is opened on the phone or Android Auto, the destination layout used (large tiles, medium tiles, or list), successful destination creation through the editor, and navigation requests and failures. Navigation failures contain only a predefined technical category, such as a missing address or an unavailable navigation app. An accepted navigation request does not confirm that guidance started. These events do not include profile names, destination names, addresses, destination identifiers, or raw error messages.</p></section>
+<section><h2>Data retention and privacy requests</h2><p>Google Analytics is configured to retain <strong>event data for 2 months</strong> and <strong>user data for 14 months</strong>. New activity resets the retention period for the relevant user data. These settings apply to detailed data. Standard aggregated reports follow Google Analytics’ retention rules. <a href="https://support.google.com/analytics/answer/7667196?hl=en">Google Analytics data retention</a></p>
+<p>To request access to, correction of, or deletion of your personal data, use the contact details above. Clearing the app’s data removes the information stored on your device. For requests concerning data already sent to Google Analytics, contact DenvrStudio.</p></section>
+</article>
+<article id="privacy-fr" lang="fr" hidden>
+<h1>Politique de confidentialité</h1>
+<p class="subtitle">QuickDrive Launcher · Android &amp; Android Auto</p>
+<section><h2>Éditeur et contact</h2><p>QuickDrive Launcher est publiée par <strong>DenvrStudio</strong>. Pour toute question de confidentialité ou demande concernant vos données personnelles, contactez <a href="mailto:denvrstudio@gmail.com">denvrstudio@gmail.com</a>.</p></section>
+<section><h2>Profils et destinations</h2><p>QuickDrive Launcher ne nécessite aucun compte. Vos profils, les noms et adresses de vos destinations et les paramètres associés sont stockés sur votre appareil pour vous permettre d’organiser et de retrouver vos destinations sur le téléphone et dans Android Auto.</p>
+<p>Ces données restent sur votre appareil jusqu’à leur suppression. Vous pouvez modifier ou supprimer les profils et destinations dans l’application, ou effacer toutes les données locales de l’application dans les paramètres Android. Les sauvegardes exportées sont stockées séparément et doivent être supprimées à l’endroit où vous les avez enregistrées.</p></section>
+<section><h2>Navigation, partage et sauvegardes</h2><p>Lorsque vous ouvrez une destination dans votre GPS, QuickDrive Launcher transmet son adresse à cette application. Le GPS traite l’adresse selon sa propre politique de confidentialité.</p>
+<p>Lorsque vous partagez une destination, QuickDrive Launcher transmet son nom et, si elle est disponible, son adresse à l’application sélectionnée dans le menu de partage Android.</p>
+<p>Vous pouvez exporter vos profils, destinations et paramètres dans un fichier de sauvegarde <code>.qdl</code>. La protection par mot de passe est facultative. Une sauvegarde protégée par mot de passe est chiffrée. Toute personne ayant accès à une sauvegarde non protégée peut en lire le contenu. Si vous enregistrez une sauvegarde dans un service cloud ou la partagez, ce service ou son destinataire reçoit une copie du fichier.</p></section>
+<section><h2>Mesure d’utilisation avec Firebase</h2><p>DenvrStudio utilise <strong>Google Analytics pour Firebase</strong> pour comprendre l’utilisation de QuickDrive Launcher. Le SDK transmet à Google un identifiant d’installation de l’application, des événements d’utilisation comme les ouvertures et les sessions, ainsi qu’une localisation approximative déduite de l’adresse IP. Ces données sont chiffrées pendant leur transfert. QuickDrive Launcher désactive la collecte de l’identifiant publicitaire Android. <a href="https://support.google.com/analytics/answer/11582702?hl=fr">Collecte des données par Google Analytics pour Firebase</a></p>
+<p>QuickDrive Launcher mesure l’ouverture sur téléphone ou Android Auto, l’affichage des destinations utilisé (grandes tuiles, tuiles moyennes ou liste), la création réussie d’une destination depuis l’éditeur, ainsi que les demandes et échecs de navigation. Les échecs contiennent uniquement une catégorie technique prédéfinie, comme une adresse manquante ou un GPS indisponible. Une demande de navigation acceptée ne confirme pas le démarrage du guidage. Ces événements ne contiennent ni noms de profils ou de destinations, ni adresses, ni identifiants de destinations, ni messages d’erreur bruts.</p></section>
+<section><h2>Conservation des données et demandes de confidentialité</h2><p>Google Analytics est configuré pour conserver les <strong>données d’événements pendant 2 mois</strong> et les <strong>données utilisateur pendant 14 mois</strong>. Une nouvelle activité réinitialise la durée de conservation des données utilisateur concernées. Ces réglages s’appliquent aux données détaillées. Les rapports agrégés standards suivent les règles de conservation de Google Analytics. <a href="https://support.google.com/analytics/answer/7667196?hl=fr">Conservation des données Google Analytics</a></p>
+<p>Pour demander l’accès à vos données personnelles, leur correction ou leur suppression, utilisez les coordonnées ci-dessus. Effacer les données de l’application supprime les informations stockées sur votre appareil. Pour les demandes concernant les données déjà transmises à Google Analytics, contactez DenvrStudio.</p></section>
+</article>
+<article id="privacy-es" lang="es" hidden>
+<h1>Política de privacidad</h1>
+<p class="subtitle">QuickDrive Launcher · Android &amp; Android Auto</p>
+<section><h2>Editor y contacto</h2><p>QuickDrive Launcher es una aplicación publicada por <strong>DenvrStudio</strong>. Para consultas de privacidad o solicitudes sobre tus datos personales, escribe a <a href="mailto:denvrstudio@gmail.com">denvrstudio@gmail.com</a>.</p></section>
+<section><h2>Perfiles y destinos</h2><p>QuickDrive Launcher no requiere una cuenta. Tus perfiles, los nombres y direcciones de los destinos y los ajustes relacionados se guardan en tu dispositivo para organizar y consultar los destinos en el móvil y Android Auto.</p>
+<p>Los datos permanecen en el dispositivo hasta que los elimines. Puedes modificar o eliminar perfiles y destinos en la aplicación, o borrar todos sus datos locales desde los ajustes de Android. Las copias exportadas se guardan por separado y deben eliminarse de donde las hayas guardado.</p></section>
+<section><h2>Navegación, uso compartido y copias de seguridad</h2><p>Al abrir un destino en tu aplicación de navegación, QuickDrive Launcher le envía la dirección. El navegador la trata según su propia política de privacidad.</p>
+<p>Al compartir un destino, QuickDrive Launcher envía su nombre y, si está disponible, su dirección a la aplicación que elijas en el menú de compartir de Android.</p>
+<p>Puedes exportar perfiles, destinos y ajustes como archivo <code>.qdl</code>. La contraseña es opcional. Una copia protegida con contraseña está cifrada. Cualquier persona con acceso a una copia sin protección puede leer su contenido. Si guardas una copia en la nube o la compartes, el servicio o destinatario recibe una copia del archivo.</p></section>
+<section><h2>Medición del uso con Firebase</h2><p>DenvrStudio utiliza <strong>Google Analytics para Firebase</strong> para comprender el uso de QuickDrive Launcher. El SDK envía a Google un identificador de instalación, eventos de uso como aperturas y sesiones y una ubicación aproximada derivada de la dirección IP. Los datos se cifran durante la transmisión. QuickDrive Launcher desactiva la recopilación del identificador publicitario de Android. <a href="https://support.google.com/analytics/answer/11582702?hl=es">Recopilación de datos de Google Analytics para Firebase</a></p>
+<p>QuickDrive Launcher registra si se abre en el móvil o Android Auto, la vista de destinos utilizada (mosaicos grandes, medianos o lista), la creación correcta de destinos desde el editor y las solicitudes y fallos de navegación. Los fallos solo contienen una categoría técnica predefinida, como una dirección ausente o un navegador no disponible. Una solicitud aceptada no confirma que se haya iniciado el guiado. Estos eventos no incluyen nombres de perfiles o destinos, direcciones, identificadores de destinos ni mensajes de error sin procesar.</p></section>
+<section><h2>Conservación de datos y solicitudes de privacidad</h2><p>Google Analytics conserva los <strong>datos de eventos durante 2 meses</strong> y los <strong>datos de usuarios durante 14 meses</strong>. Una nueva actividad reinicia el plazo de los datos del usuario correspondiente. Estos ajustes se aplican a los datos detallados. Los informes agregados estándar siguen las reglas de conservación de Google Analytics. <a href="https://support.google.com/analytics/answer/7667196?hl=es">Conservación de datos de Google Analytics</a></p>
+<p>Para solicitar acceso, rectificación o eliminación de tus datos personales, utiliza el contacto indicado arriba. Borrar los datos de la aplicación elimina la información del dispositivo. Para solicitudes sobre datos ya enviados a Google Analytics, contacta con DenvrStudio.</p></section>
+</article>
+<article id="privacy-it" lang="it" hidden>
+<h1>Informativa sulla privacy</h1>
+<p class="subtitle">QuickDrive Launcher · Android &amp; Android Auto</p>
+<section><h2>Editore e contatti</h2><p>QuickDrive Launcher è pubblicata da <strong>DenvrStudio</strong>. Per domande sulla privacy o richieste relative ai tuoi dati personali, scrivi a <a href="mailto:denvrstudio@gmail.com">denvrstudio@gmail.com</a>.</p></section>
+<section><h2>Profili e destinazioni</h2><p>QuickDrive Launcher non richiede un account. Profili, nomi e indirizzi delle destinazioni e relative impostazioni sono salvati sul dispositivo per organizzare e consultare le destinazioni sul telefono e in Android Auto.</p>
+<p>I dati restano sul dispositivo fino alla loro eliminazione. Puoi modificare o eliminare profili e destinazioni nell’app, oppure cancellare tutti i dati locali dell’app nelle impostazioni Android. I backup esportati sono salvati separatamente e devono essere eliminati dalla posizione in cui li hai salvati.</p></section>
+<section><h2>Navigazione, condivisione e backup</h2><p>Quando apri una destinazione nel navigatore, QuickDrive Launcher gli trasmette l’indirizzo. Il navigatore lo tratta secondo la propria informativa sulla privacy.</p>
+<p>Quando condividi una destinazione, QuickDrive Launcher trasmette il nome e, se disponibile, l’indirizzo all’app scelta nel menu di condivisione Android.</p>
+<p>Puoi esportare profili, destinazioni e impostazioni in un file <code>.qdl</code>. La password è facoltativa. Un backup protetto da password è cifrato. Chiunque abbia accesso a un backup non protetto può leggerne il contenuto. Se lo salvi su un servizio cloud o lo condividi, il servizio o destinatario riceve una copia del file.</p></section>
+<section><h2>Analisi dell’utilizzo con Firebase</h2><p>DenvrStudio usa <strong>Google Analytics per Firebase</strong> per comprendere l’utilizzo di QuickDrive Launcher. L’SDK invia a Google un identificatore di installazione, eventi come aperture e sessioni e una posizione approssimativa ricavata dall’indirizzo IP. I dati sono cifrati durante il trasferimento. QuickDrive Launcher disattiva la raccolta dell’ID pubblicitario Android. <a href="https://support.google.com/analytics/answer/11582702?hl=it">Raccolta dei dati di Google Analytics per Firebase</a></p>
+<p>QuickDrive Launcher registra l’apertura sul telefono o in Android Auto, la vista delle destinazioni (riquadri grandi, medi o elenco), la creazione riuscita di destinazioni dall’editor e le richieste e gli errori di navigazione. Gli errori contengono solo una categoria tecnica predefinita, come indirizzo mancante o navigatore non disponibile. Una richiesta accettata non conferma l’avvio della guida. Questi eventi non includono nomi di profili o destinazioni, indirizzi, identificatori di destinazioni o messaggi di errore grezzi.</p></section>
+<section><h2>Conservazione dei dati e richieste sulla privacy</h2><p>Google Analytics è configurato per conservare i <strong>dati degli eventi per 2 mesi</strong> e i <strong>dati degli utenti per 14 mesi</strong>. Una nuova attività reimposta il periodo di conservazione dei dati dell’utente interessato. Queste impostazioni si applicano ai dati dettagliati. I report aggregati standard seguono le regole di conservazione di Google Analytics. <a href="https://support.google.com/analytics/answer/7667196?hl=it">Conservazione dei dati di Google Analytics</a></p>
+<p>Per chiedere accesso, rettifica o cancellazione dei dati personali, usa i contatti sopra indicati. Cancellare i dati dell’app rimuove le informazioni sul dispositivo. Per richieste sui dati già inviati a Google Analytics, contatta DenvrStudio.</p></section>
+</article>
+<article id="privacy-pt" lang="pt" hidden>
+<h1>Política de privacidade</h1>
+<p class="subtitle">QuickDrive Launcher · Android &amp; Android Auto</p>
+<section><h2>Editor e contacto</h2><p>O QuickDrive Launcher é publicado pela <strong>DenvrStudio</strong>. Para questões de privacidade ou pedidos relativos aos teus dados pessoais, contacta <a href="mailto:denvrstudio@gmail.com">denvrstudio@gmail.com</a>.</p></section>
+<section><h2>Perfis e destinos</h2><p>O QuickDrive Launcher não exige uma conta. Os perfis, nomes e moradas dos destinos e definições associadas são guardados no dispositivo para organizares e consultares os destinos no telemóvel e no Android Auto.</p>
+<p>Estes dados permanecem no dispositivo até serem eliminados. Podes editar ou eliminar perfis e destinos na aplicação, ou limpar todos os dados locais da aplicação nas definições Android. As cópias exportadas são guardadas separadamente e devem ser eliminadas do local onde as guardaste.</p></section>
+<section><h2>Navegação, partilha e cópias de segurança</h2><p>Quando abres um destino no GPS, o QuickDrive Launcher transmite a morada à aplicação de navegação. Esta trata a morada segundo a sua própria política de privacidade.</p>
+<p>Quando partilhas um destino, o QuickDrive Launcher transmite o nome e, se disponível, a morada à aplicação selecionada no menu de partilha Android.</p>
+<p>Podes exportar perfis, destinos e definições num ficheiro <code>.qdl</code>. A palavra-passe é opcional. Uma cópia protegida por palavra-passe é cifrada. Qualquer pessoa com acesso a uma cópia não protegida pode ler o seu conteúdo. Se guardares uma cópia num serviço na nuvem ou a partilhares, o serviço ou destinatário recebe uma cópia do ficheiro.</p></section>
+<section><h2>Medição de utilização com Firebase</h2><p>A DenvrStudio utiliza o <strong>Google Analytics para Firebase</strong> para compreender a utilização do QuickDrive Launcher. O SDK envia à Google um identificador de instalação, eventos de utilização como aberturas e sessões e uma localização aproximada derivada do endereço IP. Estes dados são cifrados durante a transmissão. O QuickDrive Launcher desativa a recolha do identificador de publicidade Android. <a href="https://support.google.com/analytics/answer/11582702?hl=pt">Recolha de dados do Google Analytics para Firebase</a></p>
+<p>O QuickDrive Launcher regista a abertura no telemóvel ou Android Auto, a apresentação dos destinos (mosaicos grandes, médios ou lista), a criação bem-sucedida de destinos no editor e os pedidos e falhas de navegação. As falhas contêm apenas uma categoria técnica predefinida, como morada em falta ou GPS indisponível. Um pedido aceite não confirma o início da orientação. Estes eventos não incluem nomes de perfis ou destinos, moradas, identificadores de destinos nem mensagens de erro em bruto.</p></section>
+<section><h2>Conservação de dados e pedidos de privacidade</h2><p>O Google Analytics está configurado para conservar os <strong>dados de eventos durante 2 meses</strong> e os <strong>dados de utilizadores durante 14 meses</strong>. Nova atividade reinicia o prazo dos dados do utilizador em causa. Estas definições aplicam-se aos dados detalhados. Os relatórios agregados padrão seguem as regras de conservação do Google Analytics. <a href="https://support.google.com/analytics/answer/7667196?hl=pt">Conservação de dados do Google Analytics</a></p>
+<p>Para pedir acesso, retificação ou eliminação dos teus dados pessoais, utiliza o contacto acima. Limpar os dados da aplicação elimina as informações do dispositivo. Para pedidos relativos a dados já enviados ao Google Analytics, contacta a DenvrStudio.</p></section>
+</article>
+<article id="privacy-de" lang="de" hidden>
+<h1>Datenschutzerklärung</h1>
+<p class="subtitle">QuickDrive Launcher · Android &amp; Android Auto</p>
+<section><h2>Herausgeber und Kontakt</h2><p>QuickDrive Launcher wird von <strong>DenvrStudio</strong> veröffentlicht. Bei Datenschutzfragen oder Anfragen zu deinen personenbezogenen Daten schreibe an <a href="mailto:denvrstudio@gmail.com">denvrstudio@gmail.com</a>.</p></section>
+<section><h2>Profile und Ziele</h2><p>QuickDrive Launcher benötigt kein Konto. Profile, Zielnamen und Adressen sowie zugehörige Einstellungen werden auf deinem Gerät gespeichert, damit du Ziele auf dem Smartphone und in Android Auto ordnen und aufrufen kannst.</p>
+<p>Diese Daten bleiben bis zur Löschung auf dem Gerät. Du kannst Profile und Ziele in der App bearbeiten oder löschen oder alle lokalen App-Daten in den Android-Einstellungen entfernen. Exportierte Sicherungen werden separat gespeichert und müssen an ihrem Speicherort gelöscht werden.</p></section>
+<section><h2>Navigation, Teilen und Sicherungen</h2><p>Wenn du ein Ziel in deiner Navi-App öffnest, übergibt QuickDrive Launcher die Adresse an diese App. Die Navi-App verarbeitet sie gemäß ihrer eigenen Datenschutzerklärung.</p>
+<p>Beim Teilen eines Ziels übergibt QuickDrive Launcher dessen Namen und, falls vorhanden, die Adresse an die App, die du im Android-Menü zum Teilen auswählst.</p>
+<p>Du kannst Profile, Ziele und Einstellungen als <code>.qdl</code>-Sicherung exportieren. Der Passwortschutz ist optional. Eine passwortgeschützte Sicherung ist verschlüsselt. Jeder mit Zugriff auf eine ungeschützte Sicherung kann deren Inhalt lesen. Beim Speichern in einem Cloud-Dienst oder Teilen erhält der Dienst oder Empfänger eine Kopie der Datei.</p></section>
+<section><h2>Nutzungsanalyse mit Firebase</h2><p>DenvrStudio nutzt <strong>Google Analytics für Firebase</strong>, um die Nutzung von QuickDrive Launcher zu verstehen. Das SDK sendet Google eine App-Installationskennung, Nutzungsereignisse wie App-Aufrufe und Sitzungen sowie einen aus der IP-Adresse abgeleiteten ungefähren Standort. Die Daten werden bei der Übertragung verschlüsselt. QuickDrive Launcher deaktiviert die Erfassung der Android-Werbe-ID. <a href="https://support.google.com/analytics/answer/11582702?hl=de">Datenerfassung durch Google Analytics für Firebase</a></p>
+<p>QuickDrive Launcher erfasst, ob die App auf dem Smartphone oder in Android Auto geöffnet wird, die Zielansicht (große oder mittlere Kacheln oder Liste), erfolgreich im Editor angelegte Ziele sowie Navigationsanfragen und Fehler. Fehler enthalten nur eine vorgegebene technische Kategorie, etwa fehlende Adresse oder nicht verfügbare Navi-App. Eine angenommene Anfrage bestätigt keinen Start der Zielführung. Diese Ereignisse enthalten keine Profil- oder Zielnamen, Adressen, Zielkennungen oder unverarbeiteten Fehlermeldungen.</p></section>
+<section><h2>Aufbewahrung und Datenschutzanfragen</h2><p>Google Analytics ist so eingestellt, dass <strong>Ereignisdaten 2 Monate</strong> und <strong>Nutzerdaten 14 Monate</strong> aufbewahrt werden. Neue Aktivität setzt die Frist der betreffenden Nutzerdaten zurück. Diese Einstellungen gelten für detaillierte Daten. Für standardmäßige aggregierte Berichte gelten die Aufbewahrungsregeln von Google Analytics. <a href="https://support.google.com/analytics/answer/7667196?hl=de">Datenaufbewahrung bei Google Analytics</a></p>
+<p>Für Auskunft, Berichtigung oder Löschung personenbezogener Daten nutze die obigen Kontaktdaten. Das Löschen der App-Daten entfernt Informationen auf deinem Gerät. Bei Anfragen zu bereits an Google Analytics übermittelten Daten wende dich an DenvrStudio.</p></section>
+</article></main>
+<footer class="dark"><div class="wrap foot"><span>QuickDrive Launcher · DenvrStudio</span><a class="home-link home-label" href="en-US/index.html">Home</a><a id="contact" href="mailto:denvrstudio@gmail.com">Contact</a></div></footer>
+<script>
+(() => {
+  const labels = {"fr":{"title":"Politique de confidentialité","home":"Accueil","contact":"Contact"},"es":{"title":"Política de privacidad","home":"Inicio","contact":"Contacto"},"it":{"title":"Informativa sulla privacy","home":"Home","contact":"Contatti"},"de":{"title":"Datenschutzerklärung","home":"Startseite","contact":"Kontakt"},"pt":{"title":"Política de privacidade","home":"Início","contact":"Contacto"},"en":{"title":"Privacy Policy","home":"Home","contact":"Contact"}};
+  const requested = new URLSearchParams(location.search).get('lang');
+  const preferred = (navigator.languages || [navigator.language]).map(value => value.toLowerCase().split('-')[0]);
+  const lang = requested && labels[requested] ? requested : requested ? 'en' : preferred.find(value => labels[value]) || 'en';
+  document.documentElement.lang = lang;
+  document.title = labels[lang].title + ' | QuickDrive Launcher';
+  document.querySelectorAll('article').forEach(article => { article.hidden = article.lang !== lang; });
+  document.querySelectorAll('.language-switch a').forEach(link => {
+    if (link.lang === lang) link.setAttribute('aria-current', 'page');
+  });
+  const homes = { en: 'en-US/index.html', fr: 'index.html?lang=fr', es: 'es-ES/index.html', it: 'it-IT/index.html', de: 'de-DE/index.html', pt: 'pt-PT/index.md' };
+  document.querySelectorAll('.home-link').forEach(link => { link.href = homes[lang]; });
+  document.querySelectorAll('.home-label').forEach(link => { link.textContent = labels[lang].home; });
+  document.querySelector('#contact').textContent = labels[lang].contact;
+  const skips = {en:'Skip to content',fr:'Aller au contenu',es:'Ir al contenido',it:'Vai al contenuto',pt:'Ir para o conteúdo',de:'Zum Inhalt'};
+  document.querySelector('#skip').textContent = skips[lang];
+})();
+</script>
 </body>
 </html>

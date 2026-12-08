@@ -4,7 +4,7 @@
 
 <img src="../assets/app-icon-512.png" alt="QuickDrive Launcher" width="104">
 
-**Tus direcciones habituales en un solo lugar, en Android y Android Auto.**
+**Tus destinos habituales en un solo lugar, en Android y Android Auto.**
 
 QuickDrive Launcher reúne los accesos directos a tus destinos habituales. Guarda el colegio, la oficina, la dirección de un cliente o tu aparcamiento de siempre. Cuando llegue el momento de salir, toca el destino guardado para abrirlo en el navegador desde el móvil o Android Auto.
 
@@ -23,7 +23,7 @@ Prueba gratis QuickDrive Launcher en tu móvil Android y con Android Auto.
 - **Importa y vuelve a compartir** — Recibe un lugar o enlace de mapa desde el menú de compartir de otra aplicación. Guárdalo en un perfil y comparte el destino cuando lo necesites.
 - **Conserva tu navegador** — Toca un destino para enviar su dirección a una aplicación compatible, como Waze o Google Maps. Tu navegador se encarga de la ruta.
 
-Usa los mismos perfiles y destinos en Android Auto. La mayoría de las acciones de gestión también están disponibles en la pantalla del coche, como añadir, editar, copiar, eliminar y reordenar con los controles de la interfaz. Prepara las direcciones y haz los cambios con el coche estacionado. La importación, el uso compartido y las copias se gestionan en el móvil.
+Usa los mismos perfiles y destinos en Android Auto. La mayoría de las acciones de gestión también están disponibles en la pantalla del coche, como añadir, editar, copiar, eliminar y reordenar con los controles de la interfaz. Prepara los destinos y haz los cambios con el coche estacionado. La importación, el uso compartido y las copias se gestionan en el móvil.
 
 ## Del colegio a tu próxima cita
 
@@ -33,7 +33,7 @@ Usa los mismos perfiles y destinos en Android Auto. La mayoría de las acciones 
 
 ## ¿Por qué QuickDrive Launcher?
 
-Un objetivo sencillo. Reunir tus direcciones, organizarlas con claridad y encontrarlas al salir. Una aplicación para el día a día, con tus perfiles en el móvil y Android Auto.
+Un objetivo sencillo. Reunir tus destinos, organizarlos con claridad y encontrarlos al salir. Una aplicación para el día a día, con tus perfiles en el móvil y Android Auto.
 
 **¿Es gratis? ¿Necesito una cuenta?**
 
@@ -56,7 +56,7 @@ Los perfiles y las direcciones permanecen en el móvil. Al navegar o compartir, 
 
 ## Con Android Auto
 
-Abre tus perfiles en la pantalla del coche y elige un destino para enviar su dirección a un navegador compatible. Prepara las direcciones y modifica los perfiles con el coche estacionado.
+Abre tus perfiles en la pantalla del coche y elige un destino para enviar su dirección a un navegador compatible. Prepara los destinos y modifica los perfiles con el coche estacionado.
 
 <a href="../en-US/android-auto-01-drive.jpg"><img src="../en-US/android-auto-01-drive.jpg" alt="Con Android Auto" width="730"></a>
 
@@ -64,7 +64,7 @@ Abre tus perfiles en la pantalla del coche y elige un destino para enviar su dir
 
 ## Del móvil al coche
 
-Guarda las direcciones en el móvil. Conéctalo a Android Auto para ver los mismos perfiles y destinos.
+Guarda los destinos en el móvil. Conéctalo a Android Auto para ver los mismos perfiles y destinos.
 
 ## Información práctica
 
@@ -72,7 +72,7 @@ Android 8 o posterior en el móvil. Android Auto requiere un móvil y un coche o
 
 Gratis y sin necesidad de crear una cuenta. Disponible en español, inglés, francés, italiano, portugués y alemán.
 
-Los perfiles y las direcciones se guardan en el móvil. Firebase Analytics mide el uso de la aplicación. El evento de navegación no incluye nombres ni direcciones de destinos. [Política de privacidad](https://denvrstudio.github.io/QuickDriveLauncher/)
+Los perfiles y las direcciones se guardan en el móvil. Firebase Analytics mide el uso de la aplicación. El evento de navegación no incluye nombres ni direcciones de destinos. [Política de privacidad](../privacy_policy.html?lang=es)
 
 ## Preguntas frecuentes
 
@@ -82,7 +82,7 @@ Sí. Los accesos directos también funcionan en el móvil con un navegador compa
 **¿Tengo que cambiar de aplicación de navegación?**  
 Puedes seguir usando tu aplicación de navegación si admite las direcciones que envían Android o Android Auto.
 
-**¿Cómo llevo mis direcciones a otro móvil?**  
+**¿Cómo llevo mis destinos a otro móvil?**
 Exporta e importa una copia .qdl. La importación sustituye los datos existentes.
 
 **¿En qué idiomas está disponible?**  

@@ -62,7 +62,7 @@ Android 8 ou posterior no telemóvel. O Android Auto requer um telemóvel e um c
 
 Grátis e sem necessidade de criar conta. Disponível em português, inglês, francês, espanhol, italiano e alemão.
 
-Os perfis e as moradas ficam no telemóvel. O Firebase Analytics mede a utilização da aplicação. O evento de navegação não inclui os nomes nem as moradas dos destinos. [Política de privacidade](https://denvrstudio.github.io/QuickDriveLauncher/)
+Os perfis e as moradas ficam no telemóvel. O Firebase Analytics mede a utilização da aplicação. O evento de navegação não inclui os nomes nem as moradas dos destinos. [Política de privacidade](../privacy_policy.html?lang=pt)
 
 ## Perguntas frequentes
 

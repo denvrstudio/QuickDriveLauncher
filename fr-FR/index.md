@@ -4,7 +4,7 @@
 
 <img src="../assets/app-icon-512.png" alt="QuickDrive Launcher" width="104">
 
-**Toutes vos adresses du quotidien au même endroit, sur Android et Android Auto.**
+**Toutes vos destinations du quotidien au même endroit, sur Android et Android Auto.**
 
 QuickDrive Launcher rassemble vos raccourcis de déplacement au même endroit. Enregistrez l’école, le bureau, l’adresse d’un client ou votre parking habituel. Au moment de partir, touchez la destination pour l’ouvrir dans votre GPS depuis le téléphone ou Android Auto.
 
@@ -23,7 +23,7 @@ Marre de chercher un favori dans Waze ou Google Maps ? QuickDrive Launcher regro
 - **Importez et repartagez** — Recevez un lieu ou un lien de carte depuis le partage d’une autre application. Enregistrez-le dans un profil, puis partagez sa destination si besoin.
 - **Gardez votre GPS habituel** — Touchez une destination pour transmettre son adresse à une application compatible, comme Waze ou Google Maps. Votre GPS prend en charge le trajet.
 
-Retrouvez les mêmes profils et destinations dans Android Auto. La plupart des commandes de gestion sont aussi disponibles sur l’écran de la voiture, notamment l’ajout, la modification, la copie, la suppression et le réordonnancement avec les commandes de l’interface. Préparez vos adresses et effectuez les modifications à l’arrêt. L’import, le partage et les sauvegardes se gèrent sur le téléphone.
+Retrouvez les mêmes profils et destinations dans Android Auto. La plupart des commandes de gestion sont aussi disponibles sur l’écran de la voiture, notamment l’ajout, la modification, la copie, la suppression et le réordonnancement avec les commandes de l’interface. Préparez vos destinations et effectuez les modifications à l’arrêt. L’import, le partage et les sauvegardes se gèrent sur le téléphone.
 
 ## Du matin au prochain rendez-vous
 
@@ -33,7 +33,7 @@ Retrouvez les mêmes profils et destinations dans Android Auto. La plupart des c
 
 ## Pourquoi QuickDrive Launcher ?
 
-L’objectif est simple. Rassembler vos adresses, les organiser clairement et les retrouver au moment de partir. Une application facile à utiliser au quotidien, avec vos profils sur le téléphone et Android Auto.
+L’objectif est simple. Rassembler vos destinations, les organiser clairement et les retrouver au moment de partir. Une application facile à utiliser au quotidien, avec vos profils sur le téléphone et Android Auto.
 
 **Est-ce gratuit ? Faut-il un compte ?**
 
@@ -56,7 +56,7 @@ Les profils et adresses restent sur votre téléphone. Une adresse est transmise
 
 ## Avec Android Auto
 
-Retrouvez vos profils et sélectionnez une destination sur l’écran de la voiture pour transmettre son adresse au GPS compatible. Préparez les adresses et modifiez les profils à l’arrêt.
+Retrouvez vos profils et sélectionnez une destination sur l’écran de la voiture pour transmettre son adresse au GPS compatible. Préparez les destinations et modifiez les profils à l’arrêt.
 
 <a href="../en-US/android-auto-01-drive.jpg"><img src="../en-US/android-auto-01-drive.jpg" alt="Avec Android Auto" width="730"></a>
 
@@ -64,7 +64,7 @@ Retrouvez vos profils et sélectionnez une destination sur l’écran de la voit
 
 ## Du téléphone à la voiture
 
-Enregistrez vos adresses sur le téléphone. Connectez-le à Android Auto pour retrouver les mêmes profils et destinations.
+Enregistrez vos destinations sur le téléphone. Connectez-le à Android Auto pour retrouver les mêmes profils et destinations.
 
 ## Infos pratiques
 
@@ -72,7 +72,7 @@ Android 8 ou ultérieur sur téléphone. Android Auto requiert un téléphone et
 
 Utilisation gratuite, sans compte dans l’application. Disponible en français, anglais, espagnol, italien, portugais et allemand.
 
-Les profils et adresses sont enregistrés sur le téléphone. Firebase Analytics mesure l’utilisation de l’app. L’événement de navigation ne contient ni le nom ni l’adresse de la destination. [Politique de confidentialité](https://denvrstudio.github.io/QuickDriveLauncher/)
+Les profils et adresses sont enregistrés sur le téléphone. Firebase Analytics mesure l’utilisation de l’app. L’événement de navigation ne contient ni le nom ni l’adresse de la destination. [Politique de confidentialité](../privacy_policy.html?lang=fr)
 
 ## Questions fréquentes
 
@@ -82,7 +82,7 @@ Oui, les raccourcis fonctionnent aussi sur le téléphone avec un GPS compatible
 **Dois-je changer d’application GPS ?**  
 Vous pouvez conserver votre application de navigation si elle accepte les adresses envoyées par Android ou Android Auto.
 
-**Comment retrouver mes adresses sur un nouveau téléphone ?**  
+**Comment retrouver mes destinations sur un nouveau téléphone ?**
 Exportez puis importez votre sauvegarde .qdl. L’import remplace les données présentes.
 
 **Quelles langues sont disponibles ?**  

@@ -4,9 +4,9 @@
 
 <img src="../assets/app-icon-512.png" alt="QuickDrive Launcher" width="104">
 
-**Alle Alltagsadressen an einem Ort auf Android und in Android Auto.**
+**Alle Alltagsziele an einem Ort auf Android und in Android Auto.**
 
-QuickDrive Launcher sammelt die Adressen deiner täglichen Wege an einem Ort. Speichere die Schule, das Büro, die Adresse eines Kunden oder deinen üblichen Parkplatz. Wenn du aufbrichst, genügt ein Tippen auf das gespeicherte Ziel, um die Adresse in deiner Navi-App auf dem Smartphone oder in Android Auto zu öffnen.
+QuickDrive Launcher sammelt die Ziele deiner täglichen Wege an einem Ort. Speichere die Schule, das Büro, die Adresse eines Kunden oder deinen üblichen Parkplatz. Wenn du aufbrichst, genügt ein Tippen auf das gespeicherte Ziel, um die Adresse in deiner Navi-App auf dem Smartphone oder in Android Auto zu öffnen.
 
 [**Am Test teilnehmen**](https://play.google.com/apps/testing/fr.quickdrivelauncher.app)
 
@@ -23,7 +23,7 @@ Suchst du deine Favoriten immer wieder in Waze oder Google Maps? QuickDrive Laun
 - **Importieren und weiterteilen** — Empfange einen Ort oder Kartenlink über das Teilen-Menü einer anderen App. Speichere ihn in einem Profil und teile das Ziel bei Bedarf weiter.
 - **Deine Navi-App behalten** — Tippe auf ein Ziel, um die Adresse an eine kompatible App wie Waze oder Google Maps zu senden. Deine Navi-App übernimmt die Route.
 
-Nutze dieselben Profile und Ziele in Android Auto. Die meisten Verwaltungsbefehle sind auch auf dem Fahrzeugdisplay verfügbar, darunter Hinzufügen, Bearbeiten, Kopieren, Löschen und Sortieren über die Bedienelemente. Bereite Adressen und Änderungen im geparkten Fahrzeug vor. Import, Teilen und Sicherungen erfolgen auf dem Smartphone.
+Nutze dieselben Profile und Ziele in Android Auto. Die meisten Verwaltungsbefehle sind auch auf dem Fahrzeugdisplay verfügbar, darunter Hinzufügen, Bearbeiten, Kopieren, Löschen und Sortieren über die Bedienelemente. Bereite Ziele und Änderungen im geparkten Fahrzeug vor. Import, Teilen und Sicherungen erfolgen auf dem Smartphone.
 
 ## Vom Schulweg zum nächsten Termin
 
@@ -33,7 +33,7 @@ Nutze dieselben Profile und Ziele in Android Auto. Die meisten Verwaltungsbefehl
 
 ## Warum QuickDrive Launcher?
 
-Ein einfaches Ziel. Adressen sammeln, übersichtlich ordnen und beim Losfahren wiederfinden. Eine App für den Alltag, mit deinen Profilen auf dem Smartphone und in Android Auto.
+Ein einfaches Ziel. Ziele sammeln, übersichtlich ordnen und beim Losfahren wiederfinden. Eine App für den Alltag, mit deinen Profilen auf dem Smartphone und in Android Auto.
 
 **Ist die App kostenlos? Brauche ich ein Konto?**
 
@@ -58,7 +58,7 @@ Profile und Adressen bleiben auf deinem Smartphone. Beim Navigieren oder Teilen 
 
 ## Mit Android Auto
 
-Öffne deine Profile auf dem Fahrzeugdisplay und wähle ein Ziel, um seine Adresse an eine kompatible Navi-App zu senden. Bereite Adressen vor und bearbeite Profile bei geparktem Fahrzeug.
+Öffne deine Profile auf dem Fahrzeugdisplay und wähle ein Ziel, um seine Adresse an eine kompatible Navi-App zu senden. Bereite Ziele vor und bearbeite Profile bei geparktem Fahrzeug.
 
 <a href="../en-US/android-auto-01-drive.jpg"><img src="../en-US/android-auto-01-drive.jpg" alt="Mit Android Auto" width="730"></a>
 
@@ -66,7 +66,7 @@ Profile und Adressen bleiben auf deinem Smartphone. Beim Navigieren oder Teilen 
 
 ## Vom Smartphone ins Auto
 
-Speichere Adressen auf dem Smartphone. Verbinde es mit Android Auto, um dieselben Profile und Ziele zu sehen.
+Speichere Ziele auf dem Smartphone. Verbinde es mit Android Auto, um dieselben Profile und Ziele zu sehen.
 
 ## Praktische Informationen
 
@@ -74,7 +74,7 @@ Android 8 oder neuer auf dem Smartphone. Android Auto erfordert ein kompatibles 
 
 Kostenlos und ohne App-Konto. Verfügbar auf Deutsch, Englisch, Französisch, Spanisch, Italienisch und Portugiesisch.
 
-Profile und Adressen bleiben auf deinem Smartphone gespeichert. Firebase Analytics erfasst die App-Nutzung. Das Navigationsereignis enthält weder Zielnamen noch Adressen. [Datenschutzerklärung](https://denvrstudio.github.io/QuickDriveLauncher/)
+Profile und Adressen bleiben auf deinem Smartphone gespeichert. Firebase Analytics erfasst die App-Nutzung. Das Navigationsereignis enthält weder Zielnamen noch Adressen. [Datenschutzerklärung](../privacy_policy.html?lang=de)
 
 ## Häufige Fragen
 
@@ -84,7 +84,7 @@ Ja. Die Verknüpfungen funktionieren auch auf dem Smartphone mit einer kompatibl
 **Muss ich meine Navi-App wechseln?**  
 Du kannst deine bisherige Navi-App weiterverwenden, wenn sie von Android oder Android Auto gesendete Adressen öffnen kann.
 
-**Wie übertrage ich meine Adressen auf ein neues Smartphone?**  
+**Wie übertrage ich meine Ziele auf ein neues Smartphone?**
 Exportiere und importiere eine .qdl-Sicherung. Der Import ersetzt die vorhandenen App-Daten.
 
 **Welche Sprachen sind verfügbar?**  
